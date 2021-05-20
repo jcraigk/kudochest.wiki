@@ -1,10 +1,42 @@
 ## Basic Info
 
+From Basic Features, you'll be setting up the following elements:
+* Interactive Components
+* Slash Commands
+* Event Subscriptions
+* Bots
+* Permissions
+
 <img width="985" alt="basic_info1" src="https://user-images.githubusercontent.com/104095/118973829-f7124e80-b926-11eb-8a6b-c1f95cd4f812.png">
+
+Enable the following:
+* Enable Events
+* Always Show My Bot as Online
+
 <img width="717" alt="basic_info2" src="https://user-images.githubusercontent.com/104095/118973837-f8dc1200-b926-11eb-8132-0b2d2861b438.png">
 
 
 ## Bot Events
+
+* Subscribe to the following Bot Events:
+* app_home_opened
+* app_uninstalled
+* channel_archive
+* channel_created
+* channel_deleted
+* channel_rename
+* channel_unarchive
+* message.channels
+* message.groups
+* message.im
+* reaction_added
+* reaction_removed
+* subteam_created
+* subteam_members_changed
+* subteam_updated
+* team_join
+* team_rename
+* user_change
 
 <img width="985" alt="bot_events1" src="https://user-images.githubusercontent.com/104095/118973878-04c7d400-b927-11eb-9a5d-9685ecdecb01.png">
 <img width="716" alt="bot_events2" src="https://user-images.githubusercontent.com/104095/118973886-05f90100-b927-11eb-8394-a478240197e7.png">
@@ -12,20 +44,48 @@
 
 ## Event Subscriptions
 
+Enter the Subscriptions Request URL as `https://<your-karmachest-domain>/hooks/slack/event`.
+
 <img width="984" alt="event_subscriptions" src="https://user-images.githubusercontent.com/104095/118973923-0f826900-b927-11eb-8b74-c9af11934246.png">
 
 
-## Interactivity
+## Interactivity & Shortcuts
+
+Enter the Interactivity Request URL as `https://<your-karmachest-domain>/hooks/slack/action`.
 
 <img width="993" alt="interactivity" src="https://user-images.githubusercontent.com/104095/118973979-1dd08500-b927-11eb-9dee-8a1888554cbf.png">
 
 
 ## Redirect URLs
 
+Add the following redirect URLs:
+
+* `https://<your-karmachest-domain>/oauth/slack_integration`
+* `https://<your-karmachest-domain>/oauth/callback/slack`
+
 <img width="1001" alt="redirect_urls" src="https://user-images.githubusercontent.com/104095/118974006-27f28380-b927-11eb-8f10-cd926313298c.png">
 
 
 ## Scopes
+
+Ensure the following OAuth scopes are enabled:
+* channels:history
+* channels:join
+* channels:read
+* chat:write
+* commands
+* emoji:read
+* groups:history
+* im:history
+* im:read
+* im:write
+* mpim:history
+* mpim:read
+* reactions:read
+* team:read
+* usergroups:read
+* users.profile:read
+* users:read
 
 <img width="728" alt="scopes1" src="https://user-images.githubusercontent.com/104095/118974037-33de4580-b927-11eb-8d9d-c175e865ae05.png">
 <img width="721" alt="scopes2" src="https://user-images.githubusercontent.com/104095/118974040-350f7280-b927-11eb-9f0e-46d8053d95ab.png">
@@ -34,14 +94,24 @@
 
 ## Select Menus
 
+Enter the following Options Load URL: `https://<your-karmachest-domain>/hooks/slack/options`
+
 <img width="997" alt="select_menus" src="https://user-images.githubusercontent.com/104095/118974071-3fca0780-b927-11eb-97d4-75b8af6667a1.png">
 
 
 ## Slash Commands
 
+You may provide any slash command but `/karma` is recommended. Make sure `config.base_command` matches this command in `config/application.rb`.
+
 <img width="986" alt="slash_commands" src="https://user-images.githubusercontent.com/104095/118974099-49536f80-b927-11eb-91ce-e1b36e1f80d7.png">
 
 
 ## User Token Scopes
+
+Add the following User Token Scopes to enable Slack-based logins:
+* identity.basic
+* identity.email
+
+Note that logging into the KarmaChest website using Slack OAuth does not automatically detect the user profile. It is the same as logging in with any other OAuth provider in that the user must use the `connect` command to associate their Slack profile with their web login after they authenticate.
 
 <img width="736" alt="user_token_scopes" src="https://user-images.githubusercontent.com/104095/118974136-540e0480-b927-11eb-8298-93b9ee24137b.png">
