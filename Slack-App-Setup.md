@@ -121,6 +121,7 @@ Enter the following Options Load URL: `https://<your-karmachest-domain>/hooks/sl
 You may provide any slash command but `/karma` is recommended. Make sure `config.base_command` matches this value in `config/application.rb` (omit the leading slash).
 
 <img width="986" alt="slash_commands" src="https://user-images.githubusercontent.com/104095/118974099-49536f80-b927-11eb-91ce-e1b36e1f80d7.png">
+<img width="536" alt="edit_command" src="https://user-images.githubusercontent.com/104095/118981047-c7674480-b92e-11eb-9923-d06b74920a0d.png">
 
 
 ## User Token Scopes
