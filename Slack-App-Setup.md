@@ -1,3 +1,7 @@
+## App manifest
+
+To speed up app configuration, you can use the [[App Manifest]]. Make sure you replace `<your-karmachest-domain>` with the appropriate value before importing. This was exported during the beta phase of the feature so mileage may vary.
+
 ## Basic Info
 
 First you'll want to setup the name of the app. You can provide anything you want, but `KarmaChest` is recommended. Enter a description such as `Team engagement through micro gratitude`. Select a color - the recommended default is blue (`#3491c7`).
