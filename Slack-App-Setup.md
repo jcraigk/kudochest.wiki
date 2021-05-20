@@ -1,6 +1,6 @@
-## App manifest
+## App Manifest
 
-To speed up app configuration, you can use the [[App Manifest]]. Make sure you replace `<your-karmachest-domain>` with the appropriate value before importing. This was exported during the beta phase of the feature so mileage may vary.
+To speed up app configuration, you can use the [[App Manifest]]. Make sure you replace `<your-karmachest-domain>` with the appropriate value before importing.
 
 ## Basic Info
 
