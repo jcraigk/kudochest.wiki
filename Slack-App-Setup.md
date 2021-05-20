@@ -19,6 +19,21 @@ Ensure the following options are active:
 <img width="717" alt="basic_info2" src="https://user-images.githubusercontent.com/104095/118973837-f8dc1200-b926-11eb-8132-0b2d2861b438.png">
 
 
+## Show Tabs
+
+Ensure Home Tab is disabled. Enable Message Tab and allow users to send Slash commands from there.
+
+<img width="609" alt="show_tabs" src="https://user-images.githubusercontent.com/104095/118979732-a3573380-b92d-11eb-9479-a55f8d6dfb61.png">
+
+
+## Shortcuts
+
+To enable the `User ++` context action, enter it with `reply_tip` Callback ID. Description should be `Give 1 karma to the author of the message`.
+
+<img width="611" alt="shortcuts" src="https://user-images.githubusercontent.com/104095/118979995-e5807500-b92d-11eb-8bca-283bb695b683.png">
+<img width="1059" alt="shortcuts2" src="https://user-images.githubusercontent.com/104095/118980260-2a0c1080-b92e-11eb-904b-e8d2624263ec.png">
+
+
 ## Event Subscriptions
 
 Enter the Subscriptions Request URL as `https://<your-karmachest-domain>/hooks/slack/event`.
