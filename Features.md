@@ -13,6 +13,7 @@
 * Loot Shop
 * Bonus Calculator
 * Weekly email reports
+* Dedicated karma log channel
 
 
 ## Slack-specific features
@@ -20,3 +21,4 @@
 * Modal for giving Karma w/autocompletion
 * "Give Karma" context action
 * Option for responses in conversation threads
+* Fast Acknowledgement responses
