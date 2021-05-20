@@ -1,23 +1,25 @@
 ## Basic Info
 
-From Basic Features, you'll be setting up the following elements:
-* Interactive Components
-* Slash Commands
-* Event Subscriptions
-* Bots
-* Permissions
+First you'll want to setup the name of the app. You can provide anything you want, but `KarmaChest` is recommended. Enter a description such as `Team engagement through micro gratitude`. Select a color - the recommended default is blue (`#3491c7`).
+
+You may use the following avatar if you wish:
+
+![logo_blue](https://user-images.githubusercontent.com/104095/118978398-22e40300-b92c-11eb-82f5-f95a2c7e21cc.png)
+
+<img width="711" alt="display_info" src="https://user-images.githubusercontent.com/104095/118978573-5aeb4600-b92c-11eb-9d30-ae6dcf77c39a.png">
 
 Ensure the following options are active:
 * Enable Events
 * Always Show My Bot as Online
 
-<img width="985" alt="basic_info1" src="https://user-images.githubusercontent.com/104095/118973829-f7124e80-b926-11eb-8a6b-c1f95cd4f812.png">
 <img width="717" alt="basic_info2" src="https://user-images.githubusercontent.com/104095/118973837-f8dc1200-b926-11eb-8132-0b2d2861b438.png">
 
 
 ## Event Subscriptions
 
 Enter the Subscriptions Request URL as `https://<your-karmachest-domain>/hooks/slack/event`.
+
+For the initial setup, you'll need to respond with the appropriate challenge response. Uncomment `before_action :verify_challenge_param` in https://github.com/jcraigk/karmachest/blob/master/app/controllers/hooks/slack/base_controller.rb#L6 during initial app integration.
 
 <img width="984" alt="event_subscriptions" src="https://user-images.githubusercontent.com/104095/118973923-0f826900-b927-11eb-8b74-c9af11934246.png">
 
