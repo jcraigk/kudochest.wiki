@@ -1,0 +1,32 @@
+## General Info
+
+Provide a name ("KarmaChest" is recommended) and description for the Discord App.
+
+<img width="1393" alt="general_info" src="https://user-images.githubusercontent.com/104095/119029833-01037400-b95e-11eb-810b-53935990b92d.png">
+
+You may use the following image for the avatar:
+
+![discord_logo](https://user-images.githubusercontent.com/104095/119029967-285a4100-b95e-11eb-8414-d1e2a026df19.png)
+
+
+## OAuth2
+
+Enter the following Redirect URLs:
+* `https://<your-karmachest-domain>/oauth/callback/discord`
+* `https://<your-karmachest-domain>/oauth/discord_integration`
+
+<img width="1387" alt="oauth2" src="https://user-images.githubusercontent.com/104095/119030255-7cfdbc00-b95e-11eb-889c-d8645853e502.png">
+
+
+## Bot Settings
+
+Assign the same value you assigned to the app not as the bot username ("KarmaChest" is recommended).
+
+<img width="1265" alt="bot_settings1" src="https://user-images.githubusercontent.com/104095/119030010-36a85d00-b95e-11eb-83bd-b1dd8615f217.png">
+
+Ensure the following features are enabled:
+* Public Bot
+* Requires OAuth2 Code Grant
+* Server Members Intent
+
+<img width="1393" alt="bot_settings2" src="https://user-images.githubusercontent.com/104095/119030012-37d98a00-b95e-11eb-83a7-ed474f7ac588.png">
