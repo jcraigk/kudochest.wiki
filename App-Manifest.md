@@ -5,7 +5,7 @@ _metadata:
   major_version: 1
   minor_version: 1
 display_information:
-  name: KarmaChestDev
+  name: KarmaChest
   description: Team engagement through micro gratitude
   background_color: "#3491c7"
 features:
