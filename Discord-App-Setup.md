@@ -20,7 +20,7 @@ Enter the following Redirect URLs:
 
 ## Bot Settings
 
-Assign the same value you assigned to the app not as the bot username ("KarmaChest" is recommended).
+Assign the same value you assigned to the App as the Bot Username ("KarmaChest" is recommended).
 
 <img width="1265" alt="bot_settings1" src="https://user-images.githubusercontent.com/104095/119030010-36a85d00-b95e-11eb-83bd-b1dd8615f217.png">
 
