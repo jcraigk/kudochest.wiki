@@ -22,3 +22,7 @@ Second, you'll need to setup the chat client App at the third party website:
 
 * [[Slack App Setup]]
 * [[Discord App Setup]]
+
+After setting up the appropriate chat App, ensure you have the correct environment variables set on your web server. See https://github.com/jcraigk/karmachest#environment-variables
+
+You may also want to adjust application settings. See https://github.com/jcraigk/karmachest#fine-tuning and https://github.com/jcraigk/karmachest#periodic-jobs
