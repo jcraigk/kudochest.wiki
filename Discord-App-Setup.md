@@ -1,6 +1,6 @@
 ## General Information
 
-Provide a name and description for the Discord App. The recommended name is "KarmaChest". The recommended description is: 
+Provide a name and description for the Discord App. The recommended name is "KarmaChest" but any name may be used as the bot display name is set separately (see below). The recommended description is: 
 
 ```
 KarmaChest is a micro gratitude system (a "karma bot") that allows users within a guild to give each other karma points that accrue over time. A karma point typically represents a token of appreciation or recognition for a job well done. Users can view profiles, browse history, and watch leaderboards on the website or in Discord.
@@ -26,7 +26,7 @@ Enter the following Redirect URLs:
 
 ## Bot Settings
 
-Assign the same value you assigned to the App as the Bot Username ("KarmaChest" is recommended).
+Assigned the Bot Username ("KarmaChest" is recommended).
 
 <img width="1265" alt="bot_settings1" src="https://user-images.githubusercontent.com/104095/119030010-36a85d00-b95e-11eb-83bd-b1dd8615f217.png">
 
