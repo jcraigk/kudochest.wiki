@@ -8,6 +8,7 @@ KarmaChest is a micro gratitude system (a "karma bot") that allows users within 
 
 <img width="1393" alt="general_info" src="https://user-images.githubusercontent.com/104095/119029833-01037400-b95e-11eb-810b-53935990b92d.png">
 
+
 ## Avatar
 
 Use the following avatar image or provide a custom one with your organization's style:
@@ -26,9 +27,10 @@ Enter the following Redirect URLs:
 
 ## Bot Settings
 
-Assign the Bot Username. "KarmaChest" is recommended.
+Assign the bot Username. "KarmaChest" is recommended.
 
 <img width="1265" alt="bot_settings1" src="https://user-images.githubusercontent.com/104095/119030010-36a85d00-b95e-11eb-83bd-b1dd8615f217.png">
+
 
 Ensure the following features are enabled:
 * Public Bot
