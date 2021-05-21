@@ -1,7 +1,20 @@
+## Components
+
 Setting up KarmaChest for your organization requires the following:
 * A Slack or Discord workspace where you have permission to install apps
-* A Slack or Discord App configuration (see below)
+* A Slack or Discord App configuration
 * A web server running the Ruby on Rails app and dependencies (https://github.com/jcraigk/karmachest)
+
+
+## Chat App
+
+First, you'll need to setup the chat client App at their website:
+
+* [[Slack App Setup]]
+* [[Discord App Setup]]
+
+
+## Web Server
 
 The web server will be running the following components. You can split these out into different servers if you wish, but for single team installations, it is not recommended.
 * Postgres
@@ -18,12 +31,10 @@ You may also host the Rails portion on an internal server, requiring VPN or othe
 * Slack webhook endpoints (`https://<your-karmachest-domain/hooks/slack`) if you are integrating with Slack
 * OAuth endpoints (`https://<your-karmachest-domain/oauth`) if you are supporting OAuth logins
 
-Note that all Slack interactions occur through their REST API and webhooks, whereas most interactions for Discord are handled via WebSocket connection. So depending on your installation, you will be enabling Slack webhooks or running the Discord Gateway Listener. For multi-team installations, you may use both.
+Note that all Slack interactions occur through their REST API and webhooks, whereas most interactions for Discord are handled via WebSocket connection. So depending on your use case, you will be enabling Slack webhooks or running the Discord Gateway Listener. For multi-team installations, you may use both.
 
-Second, you'll need to setup the chat client App at their website:
 
-* [[Slack App Setup]]
-* [[Discord App Setup]]
+## Server Configuration
 
 After setting up the appropriate chat App, ensure you have the correct environment variables set on your web server. See https://github.com/jcraigk/karmachest#environment-variables
 
