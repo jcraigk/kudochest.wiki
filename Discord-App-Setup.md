@@ -1,10 +1,16 @@
 ## General Info
 
-Provide a name ("KarmaChest" is recommended) and description for the Discord App.
+Provide a name and description for the Discord App. The recommended name is "KarmaChest". The recommended description is: 
+
+```
+KarmaChest is a micro gratitude system (a "karma bot") that allows users within a guild to give each other karma points that accrue over time. A karma point typically represents a token of appreciation or recognition for a job well done. Users can view profiles, browse history, and watch leaderboards on the website or in Discord.
+```
 
 <img width="1393" alt="general_info" src="https://user-images.githubusercontent.com/104095/119029833-01037400-b95e-11eb-810b-53935990b92d.png">
 
-You may use the following image for the avatar:
+## Avatar
+
+Use the following avatar image or provide a custom one with your organization's style:
 
 ![discord_logo](https://user-images.githubusercontent.com/104095/119029967-285a4100-b95e-11eb-8414-d1e2a026df19.png)
 
