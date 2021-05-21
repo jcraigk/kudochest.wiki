@@ -64,29 +64,6 @@ Any user who first installs KarmaChest into a given workspace (Slack or Discord)
 <img width="1370" alt="bot_responses" src="https://user-images.githubusercontent.com/104095/119176058-7aaf6680-ba1f-11eb-8549-ae8fb3c79004.png">
 
 
-## Giving Karma
-
-
-
-## Emoji
-
-## Karma Limits
-
-## Giving Streaks
-
-## Schedule
-
-## Reports
-
-## Level Progression
-
-## Loot Shop
-
-## Import / Export
-
-## Reset Karma
-
-
 # Moderation
 
 ## Manage Shop
