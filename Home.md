@@ -6,7 +6,7 @@ KarmaChest is a team engagement tool for Slack and Discord. Select a topic below
 
 * [[Features]]
 * [[Screenshots]]
-* [[App Installation]]
+* [[Installation]]
 * [[Slack App Setup]]
 * [[Discord App Setup]]
 * [[Administration]]
