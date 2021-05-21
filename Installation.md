@@ -49,6 +49,8 @@ For a detailed guide, see [[Administration]].
 
 Just like any other user, you may use the `connect` command to connect your profile so that your dashboard displays your progress.
 
+If you want to install the app in multiple workspaces under the same admin login, go to "App Settings" and click the team name in the upper left, then click "Install KarmaChest" or visit `https://<your-karmachest-domain>/teams/new`. Ensure that `config.max_teams` is greater than 1 in `config/application.rb`.
+
 
 ## Onboarding
 
