@@ -52,4 +52,4 @@ Just like any other user, you may use the `connect` command to connect your prof
 
 ## Onboarding
 
-After installing and configuring the app, you'll likely want to let your users know about it and encourage them to use the website to view their progress. See[[Onboarding]] for helpful materials.
+After installing and configuring the app, you'll likely want to let your users know about it and encourage them to use the website to view their progress. See [[Onboarding]] for helpful materials.
