@@ -1,3 +1,5 @@
+To integrate KarmaChest with Slack, first you need a workspace where you have permission to install apps. You also need a dedicated Slack App, which can be setup by visiting [Slack Apps](https://api.slack.com/apps). Use the following guide to configure your App.
+
 ## App Manifest
 
 To speed up app configuration, you can use the [[App Manifest]]. Make sure you replace `<your-karmachest-domain>` with the appropriate value before importing.
