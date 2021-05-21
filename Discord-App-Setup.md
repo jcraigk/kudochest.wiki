@@ -1,3 +1,5 @@
+To integrate KarmaChest with Discord, first you need a guild where you have access to install apps. You also need a dedicated Discord App, which can be setup by visiting the [Discord Developer Portal](https://discord.com/developers/applications). Use the following guide to configure your App.
+
 ## General Information
 
 Provide a name and description for the Discord App. The recommended name is "KarmaChest" but any name may be used as the bot display name is set separately (see below). The recommended description is: 
