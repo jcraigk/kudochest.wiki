@@ -28,8 +28,7 @@
 
 ## Graphical Leaderboards
 
-![leaderboard1](https://user-images.githubusercontent.com/104095/119163249-146f1780-ba10-11eb-8679-e6ef5c3ebb18.png)
-![leaderboard2](https://user-images.githubusercontent.com/104095/119163253-15a04480-ba10-11eb-8edf-3c0d4768fd3a.png)
+<img width="527" alt="leaderboards" src="https://user-images.githubusercontent.com/104095/119164584-6ebca800-ba11-11eb-8af1-e23784514b2d.png">
 
 
 # Website Screenshots
