@@ -2,7 +2,7 @@ To integrate KarmaChest with Slack, first you need a workspace where you have pe
 
 ## App Manifest
 
-To speed up app configuration, you can use the [[App Manifest]]. Make sure you replace `<your-karmachest-domain>` with the appropriate value before importing.
+To speed up app configuration, you can use the [[Slack App Manifest]]. Make sure you replace `<your-karmachest-domain>` with the appropriate value before importing.
 
 The following instructions should produce the same result by editing app configuration manually.
 
