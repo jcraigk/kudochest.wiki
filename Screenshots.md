@@ -37,6 +37,10 @@
 
 <img width="1154" alt="login_page" src="https://user-images.githubusercontent.com/104095/119164030-d7efeb80-ba10-11eb-9b32-216bb514b5bc.png">
 
+## User Menu (Admin view)
+
+<img width="243" alt="user_menu" src="https://user-images.githubusercontent.com/104095/119169578-096bb580-ba17-11eb-8871-3a9e2b5dfa64.png">
+
 
 ## Web User Profile
 
