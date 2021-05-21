@@ -42,8 +42,6 @@ dokku storage:mount karmachest /var/lib/dokku/data/storage/karmachest:/storage
 # Set ENV
 dokku config:set karmachest <environment-var-string>
 
-
-
 # Port forwarding
 dokku proxy:ports-add karmachest http:80:3000
 dokku proxy:ports-add karmachest https:443:3000
