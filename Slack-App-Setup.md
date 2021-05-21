@@ -49,7 +49,7 @@ To enable the `User ++` context action, enter it with `reply_tip` Callback ID. D
 
 ## Event Subscriptions
 
-Enter the Subscriptions Request URL as `https://<your-karmachest-domain>/hooks/slack/event`.
+Enter the Request URL as `https://<your-karmachest-domain>/hooks/slack/event`.
 
 For the initial setup, you'll need to respond with the appropriate challenge response. Uncomment `before_action :verify_challenge_param` in https://github.com/jcraigk/karmachest/blob/master/app/controllers/hooks/slack/base_controller.rb#L6 to complete this setup. Once the verification is complete, you must re-comment the `:verify_challenge_param` action. (TODO: https://github.com/jcraigk/karmachest/issues/2)
 
@@ -81,7 +81,7 @@ Subscribe to the following Bot Events:
 
 ## Interactivity & Shortcuts
 
-Enter the "Request URL" as `https://<your-karmachest-domain>/hooks/slack/action`.
+Enter the Request URL as `https://<your-karmachest-domain>/hooks/slack/action`.
 
 <img width="993" alt="interactivity" src="https://user-images.githubusercontent.com/104095/118973979-1dd08500-b927-11eb-9dee-8a1888554cbf.png">
 
@@ -98,7 +98,7 @@ Add the following Redirect URLs:
 
 ## Scopes
 
-Ensure the following OAuth scopes are enabled:
+Ensure the following OAuth Scopes are enabled:
 * channels:history
 * channels:join
 * channels:read
@@ -139,7 +139,7 @@ You may provide any slash command but `/karma` is recommended. Make sure `config
 
 ## User Token Scopes
 
-Add the following User Token Scopes to enable Slack-based logins:
+Add the following User Token Scopes to enable Slack OAuth logins:
 * identity.basic
 * identity.email
 
