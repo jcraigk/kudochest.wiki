@@ -4,7 +4,7 @@ To speed up app configuration, you can use the [[App Manifest]]. Make sure you r
 
 ## Basic Info
 
-First you'll want to setup the name of the app. You can provide anything you want, but `KarmaChest` is recommended. Enter a description such as `Team engagement through micro gratitude`. Select a color - the recommended default is blue (`#3491c7`).
+First you'll want to setup the name of the app. You can provide anything you want, but `KarmaChest` is recommended. You can set the bot display name separately (see below) so don't worry if that name is not available. Enter a description such as `Team engagement through micro gratitude`. Select a color - the recommended default is blue (`#3491c7`).
 
 You may use the following avatar if you wish:
 
@@ -17,6 +17,13 @@ Ensure the following options are active:
 * Always Show My Bot as Online
 
 <img width="717" alt="basic_info2" src="https://user-images.githubusercontent.com/104095/118973837-f8dc1200-b926-11eb-8132-0b2d2861b438.png">
+
+
+## Bot display name
+
+You can name your bot separately from the app. Go to "App Home" and click "Edit" next to "App Display Name". Set the bot name to "KarmaChest" and the Default Name to "karmachest".
+
+<img width="541" alt="app_display_name" src="https://user-images.githubusercontent.com/104095/119153228-e97fc600-ba05-11eb-94cf-5c2c7d39cb2d.png">
 
 
 ## Show Tabs
