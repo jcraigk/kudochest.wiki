@@ -26,7 +26,7 @@ Enter the following Redirect URLs:
 
 ## Bot Settings
 
-Assigned the Bot Username ("KarmaChest" is recommended).
+Assign the Bot Username. "KarmaChest" is recommended.
 
 <img width="1265" alt="bot_settings1" src="https://user-images.githubusercontent.com/104095/119030010-36a85d00-b95e-11eb-83bd-b1dd8615f217.png">
 
