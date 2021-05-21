@@ -23,37 +23,37 @@ The web server will be running the following components. You can split these out
 * Sidekiq server
 * Discord Gateway Listener (only if integrating with Discord)
 
-First, you'll need to host the KarmaChest Ruby on Rails app. You may host it on a public server, in which case you may want to restrict logins to only those from your organization (TODO - this feature is in the works https://github.com/jcraigk/karmachest/issues/1).
+First, you'll need to host the KarmaChest Ruby on Rails app. You may host it on a public server, in which case you may want to restrict logins to only those from your organization. In `config/application.rb`, see the `config.user_email_domains` setting. Enter the domain(s) for your organization's email, such as `my-company.com` to restrict sign up and login to those email addresses.
 
-The KarmaChest server can handle multiple teams across multiple chat clients, but by default it assumes a single team installation. If you want to allow more than one installation, change `config.max_teams` in `config/application.rb (TODO - https://github.com/jcraigk/karmachest/issues/1). This is a "first come first serve" configuration so as long as you are the first user to login to the website and install the app in your workspace, all other users who login will not be presented with the option to install.
+The KarmaChest server can handle multiple teams across multiple chat clients, but by default it assumes a single team installation. If you want to allow more than one installation, change `config.max_teams` in `config/application.rb. Installations occur on a "first come first serve" basis so as long as you are the first user to login to the website and install the app in your workspace, all other users who login will not be presented with the option to install as long as `config.max_teams` is kept at the default 1.
 
 You may also host the Rails portion on an internal server, requiring VPN or other network-based access. The only endpoints that need to be exposed to the web are:
 * Slack webhook endpoints (`https://<your-karmachest-domain/hooks/slack`) if you are integrating with Slack
-* OAuth endpoints (`https://<your-karmachest-domain/oauth`) if you are supporting OAuth logins
+* OAuth callback endpoints (`https://<your-karmachest-domain/oauth`) if you are supporting OAuth logins
 
 Note that all Slack interactions occur through their REST API and webhooks, whereas most interactions for Discord are handled via WebSocket connection. So depending on your use case, you will be enabling Slack webhooks or running the Discord Gateway Listener. For multi-team installations, you may use both.
 
 
 ## Environment variables
 
-Environment variables may be provided locally in a `.env` file.
+Environment variables may be provided in a `.env` file if developing locally.
 
 You may provide `DATABASE_URL` or `config/database.yml`.
 
 You may provide `RAILS_MASTER_KEY` or `config/master.key` (run `rails credentials:edit` to generate a new key).
 
-You may provide `REDIS_URL` or leave it blank for default localhost.
+You may provide `REDIS_URL` or leave it blank for default `localhost:6379`.
 
-Provide the following to enable the web UI where app administration takes place. For local development, these will likely be `ASSET_HOST=http://localhost:3000` and `WEB_DOMAIN=localhost:3000`. Better yet, use your public [ngrok](https://ngrok.com/) info.
+Provide the following to enable the web UI where app administration takes place. For local development, these will likely be `ASSET_HOST=http://localhost:3000` and `WEB_DOMAIN=localhost:3000`. Better yet, use an [ngrok](https://ngrok.com/) tunnel.
 
-For production deploys, using `karmachest` as a subdomain probably makes sense, such as `karmachest.my-company.com`.
+For production deploys, using `karmachest` as a subdomain on your organization's primary domain probably makes sense, such as `karmachest.my-company.com`.
 
 ```
 ASSET_HOST
 WEB_DOMAIN
 ```
 
-STMP config must be provided to enable email-based login, password reset, and weekly reports. You may use an external service such as [SendGrid](https://sendgrid.com/) or you may provide your own SMTP support.
+STMP config must be provided to enable email-based login, password reset, and weekly reports. You may use an external service such as [SendGrid](https://sendgrid.com/) or you may provide your own SMTP server.
 
 ```
 SMTP_ADDRESS
@@ -62,7 +62,7 @@ SMTP_PASSWORD
 SMTP_USERNAME
 ```
 
-For Sidekiq web admin (at `/sidekiq`), setup desired username and password:
+For Sidekiq web admin UI at `/sidekiq`, setup desired username and password:
 
 ```
 SIDEKIQ_USERNAME
@@ -89,7 +89,7 @@ DISCORD_LISTENER_STARTUP_DELAY
 DISCORDRB_NONACL=true
 ```
 
-If you are working on OAuth integration, create the appropriate apps in the third party services and provide their values. You'll want to set `config.oauth_providers` in `config/application.rb` according to the integrations you have setup.
+If you are working on OAuth integration, create the appropriate apps in the third party services and provide their values. You'll want to set `config.oauth_providers` in `config/application.rb` according to the integrations you have setup. Note that OAuth integrations are automatically disabled if `config.user_email_domains` is set.
 
 ```
 OAUTH_FACEBOOK_KEY
@@ -127,15 +127,16 @@ Most of the app's basic settings are configured in `config/application.rb`. It i
 You'll want to configure when `WeeklyReport::RecurrentWorker` runs in `config/sidekiq.yml` or disable it. The weekly report requires working SMTP configuration (see above).
 
 
-## App Settings
+## Administration
 
-Once the server is running, login and click the "Add to Slack" or "Add to Discord" button. After confirming the installation and being redirected to the website, you are now the sole administrator of the app. Click your email address in the upper right and select "App Settings". From here you can control various aspects of the user experience.
+Once the server is running, login and click the "Add to Slack" or "Add to Discord" button. After confirming the installation and being redirected back to the website, you are now the sole administrator of the app. Click your email address in the upper right and select "App Settings". From here you can control various aspects of the user experience.
 
 For a detailed guide, see [[Administration]].
 
 Just like any other user, you may use the `connect` command to connect your profile so that your dashboard displays your progress.
 
 If you want to install the app in multiple workspaces under the same admin login, go to "App Settings" and click the team name in the upper left, then click "Install KarmaChest" or visit `https://<your-karmachest-domain>/teams/new`. Ensure that `config.max_teams` is greater than 1 in `config/application.rb`.
+
 
 ## Onboarding
 
