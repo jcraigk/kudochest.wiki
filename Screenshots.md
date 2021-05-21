@@ -7,15 +7,14 @@
 <img width="1140" alt="giving_karma3" src="https://user-images.githubusercontent.com/104095/119163775-93645000-ba10-11eb-8298-d151d700cbdb.png">
 <img width="873" alt="giving_karma4" src="https://user-images.githubusercontent.com/104095/119163780-93fce680-ba10-11eb-9d1e-aad90a151116.png">
 <img width="765" alt="giving_karma5" src="https://user-images.githubusercontent.com/104095/119163782-952e1380-ba10-11eb-810a-22540c586134.png">
-![screenshot4](https://user-images.githubusercontent.com/104095/119150405-4463ee00-ba03-11eb-8049-54d8432ee64c.png)
 
 
-## Input Dialog via "/karma" command (Slack only)
+## "/karma" Dialog (Slack only)
 
 ![screenshot2](https://user-images.githubusercontent.com/104095/119150402-43cb5780-ba03-11eb-8f1c-29ad198ce0a6.png)
 
 
-## Action menu "..." (Slack only)
+## Action Menu "..." (Slack only)
 
 ![screenshot3](https://user-images.githubusercontent.com/104095/119150403-4463ee00-ba03-11eb-8df0-3e199aa25ce7.png)
 
