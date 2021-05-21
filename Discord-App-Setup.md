@@ -1,4 +1,4 @@
-## General Info
+## General Information
 
 Provide a name and description for the Discord App. The recommended name is "KarmaChest". The recommended description is: 
 
