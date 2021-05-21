@@ -51,7 +51,7 @@ To enable the `User ++` context action, enter it with `reply_tip` Callback ID. D
 
 Enter the Subscriptions Request URL as `https://<your-karmachest-domain>/hooks/slack/event`.
 
-For the initial setup, you'll need to respond with the appropriate challenge response. Uncomment `before_action :verify_challenge_param` in https://github.com/jcraigk/karmachest/blob/master/app/controllers/hooks/slack/base_controller.rb#L6 during initial app integration.
+For the initial setup, you'll need to respond with the appropriate challenge response. Uncomment `before_action :verify_challenge_param` in https://github.com/jcraigk/karmachest/blob/master/app/controllers/hooks/slack/base_controller.rb#L6 to complete this setup. Once the verification is complete, you must re-comment the `:verify_challenge_param` action. (TODO: https://github.com/jcraigk/karmachest/issues/2)
 
 <img width="984" alt="event_subscriptions" src="https://user-images.githubusercontent.com/104095/118973923-0f826900-b927-11eb-8b74-c9af11934246.png">
 
