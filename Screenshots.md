@@ -42,10 +42,18 @@
 <img width="243" alt="user_menu" src="https://user-images.githubusercontent.com/104095/119169578-096bb580-ba17-11eb-8871-3a9e2b5dfa64.png">
 
 
-## Web Profile
+## Profile
 
 ![screenshot6](https://user-images.githubusercontent.com/104095/119150478-58a7eb00-ba03-11eb-91ee-cef81209873f.png)
+
+
+## Team Leaderboard
+
 ![screenshot5](https://user-images.githubusercontent.com/104095/119150473-5776be00-ba03-11eb-8a8d-66669f99a773.png)
+
+
+## History
+
 ![profile_history](https://user-images.githubusercontent.com/104095/119162462-403dcd80-ba0f-11eb-84c0-84ddd45cb0aa.png)
 
 
