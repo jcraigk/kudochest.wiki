@@ -2,7 +2,7 @@
 
 Setting up KarmaChest for your organization requires the following:
 * A Slack or Discord workspace where you have permission to install apps
-* A Slack or Discord App configuration
+* A Slack or Discord App to act as the bot
 * A web server running the Ruby on Rails app and dependencies (https://github.com/jcraigk/karmachest)
 
 
