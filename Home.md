@@ -1,5 +1,3 @@
-# KarmaChest
-
 ![Logo](https://user-images.githubusercontent.com/104095/119203626-5c119580-ba48-11eb-9632-80c75c8312df.png)
 
 
