@@ -39,3 +39,17 @@ Note that all Slack interactions occur through their REST API and webhooks, wher
 After setting up the appropriate chat App(s), ensure you have the correct environment variables set on your server. See https://github.com/jcraigk/karmachest#environment-variables
 
 You may also want to adjust application settings based on you organizational preferences. See https://github.com/jcraigk/karmachest#fine-tuning and https://github.com/jcraigk/karmachest#periodic-jobs
+
+
+## App Settings
+
+Once the server is running, login and click the "Add to Slack" or "Add to Discord" button. After confirming the installation and being redirected to the website, you are now the sole administrator of the app. Click your email address in the upper right and select "App Settings". From here you can control various aspects of the user experience.
+
+For a detailed guide, see [[Administration]].
+
+Just like any other user, you may use the `connect` command to connect your profile so that your dashboard displays your progress.
+
+
+## Onboarding
+
+After installing and configuring the app, you'll likely want to let your users know about it and encourage them to use the website to view their progress. See[[Onboarding]] for helpful materials.
