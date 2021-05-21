@@ -20,7 +20,7 @@ Use the following avatar image or provide a custom one with your organization's 
 
 ## App Home
 
-Under the App Home tab, ensure the following is enabled:
+Under the "App Home" tab, ensure the following is enabled:
 
 * Always Show My Bot as Online
 
@@ -34,7 +34,7 @@ You can name your bot separately from the app. Go to "App Home" and click "Edit"
 
 ## Show Tabs
 
-Ensure Home Tab is disabled. Enable Message Tab and allow users to send Slash commands from there.
+Ensure "Home Tab" is disabled. Enable "Message Tab" and allow users to send Slash commands from there.
 
 <img width="609" alt="show_tabs" src="https://user-images.githubusercontent.com/104095/118979732-a3573380-b92d-11eb-9479-a55f8d6dfb61.png">
 
