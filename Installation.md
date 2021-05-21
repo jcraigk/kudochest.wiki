@@ -34,11 +34,97 @@ You may also host the Rails portion on an internal server, requiring VPN or othe
 Note that all Slack interactions occur through their REST API and webhooks, whereas most interactions for Discord are handled via WebSocket connection. So depending on your use case, you will be enabling Slack webhooks or running the Discord Gateway Listener. For multi-team installations, you may use both.
 
 
-## Server Configuration
+## Environment variables
 
-After setting up the appropriate chat App(s), ensure you have the correct environment variables set on your server. See https://github.com/jcraigk/karmachest#environment-variables
+Environment variables may be provided locally in a `.env` file.
 
-You may also want to adjust application settings based on you organizational preferences. See https://github.com/jcraigk/karmachest#fine-tuning and https://github.com/jcraigk/karmachest#periodic-jobs
+You may provide `DATABASE_URL` or `config/database.yml`.
+
+You may provide `RAILS_MASTER_KEY` or `config/master.key` (run `rails credentials:edit` to generate a new key).
+
+You may provide `REDIS_URL` or leave it blank for default localhost.
+
+Provide the following to enable the web UI where app administration takes place. For local development, these will likely be `ASSET_HOST=http://localhost:3000` and `WEB_DOMAIN=localhost:3000`. Better yet, use your public [ngrok](https://ngrok.com/) info.
+
+For production deploys, using `karmachest` as a subdomain probably makes sense, such as `karmachest.my-company.com`.
+
+```
+ASSET_HOST
+WEB_DOMAIN
+```
+
+STMP config must be provided to enable email-based login, password reset, and weekly reports. You may use an external service such as [SendGrid](https://sendgrid.com/) or you may provide your own SMTP support.
+
+```
+SMTP_ADDRESS
+SMTP_DOMAIN
+SMTP_PASSWORD
+SMTP_USERNAME
+```
+
+For Sidekiq web admin (at `/sidekiq`), setup desired username and password:
+
+```
+SIDEKIQ_USERNAME
+SIDEKIQ_PASSWORD
+```
+
+If you are working on Slack integration, create a Slack App specifically for development and provide its details in the following variables. Make sure you set `config.bot_name` in `config/application.rb` accordingly. For a detailed guide, see [Slack App Setup](https://github.com/jcraigk/karmachest/wiki/Slack-App-Setup).
+
+```
+SLACK_APP_ID
+SLACK_CLIENT_ID
+SLACK_CLIENT_SECRET
+SLACK_SIGNING_SECRET
+```
+
+If you are working on Discord integration, create a Discord App specifically for development and provide its details in the following variables.  Make sure you set `config.bot_name` in `config/application.rb` accordingly. You'll also want to fire up the Discord Gateway Listener from a fresh terminal using `bin/discord_listener`. For a detailed guide, see [Discord App Setup](https://github.com/jcraigk/karmachest/wiki/Discord-App-Setup).
+
+```
+DISCORD_APP_USERNAME
+DISCORD_BOT_TOKEN
+DISCORD_CLIENT_ID
+DISCORD_CLIENT_SECRET
+DISCORD_LISTENER_STARTUP_DELAY
+DISCORDRB_NONACL=true
+```
+
+If you are working on OAuth integration, create the appropriate apps in the third party services and provide their values. You'll want to set `config.oauth_providers` in `config/application.rb` according to the integrations you have setup.
+
+```
+OAUTH_FACEBOOK_KEY
+OAUTH_FACEBOOK_SECRET
+OAUTH_GOOGLE_KEY
+OAUTH_GOOGLE_SECRET
+```
+
+For working on graphical image responses, setup an AWS bucket to cache the composed images and provide the details.
+
+```
+RESPONSE_IMAGE_AWS_ACCESS_KEY_ID
+RESPONSE_IMAGE_AWS_BUCKET
+RESPONSE_IMAGE_AWS_REGION
+RESPONSE_IMAGE_AWS_SECRET_ACCESS_KEY
+RESPONSE_IMAGE_HOST
+```
+
+## Security
+
+In `config/application.rb` you'll want to ensure that the Access Control section reflects the best configuration for your deploy.
+
+For single-team installs, leave `config.max_teams` at the default 1. After the first install occurs, no other users will be prompted to install when they login. Alternatively, if you want to administrate multiple KarmaChest installs from a single server, increase `config.max_teams`.
+
+If you are hosting the app on a public web server and your organization uses a dedicated email domain such as `my-company.com`, consider limiting logins to emails at that domain using the `config.user_email_domains` array. This will automatically disable all OAuth integrations if any domains are specified.
+
+
+## Fine Tuning
+
+Most of the app's basic settings are configured in `config/application.rb`. It is worth browsing the list of configuration options to get a sense of the features and to help debug issues that may arise.
+
+
+## Periodic Jobs
+
+You'll want to configure when `WeeklyReport::RecurrentWorker` runs in `config/sidekiq.yml` or disable it. The weekly report requires working SMTP configuration (see above).
 
 
 ## App Settings
@@ -50,7 +136,6 @@ For a detailed guide, see [[Administration]].
 Just like any other user, you may use the `connect` command to connect your profile so that your dashboard displays your progress.
 
 If you want to install the app in multiple workspaces under the same admin login, go to "App Settings" and click the team name in the upper left, then click "Install KarmaChest" or visit `https://<your-karmachest-domain>/teams/new`. Ensure that `config.max_teams` is greater than 1 in `config/application.rb`.
-
 
 ## Onboarding
 
