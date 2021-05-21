@@ -32,9 +32,13 @@ Assign the bot Username. "KarmaChest" is recommended.
 <img width="1265" alt="bot_settings1" src="https://user-images.githubusercontent.com/104095/119030010-36a85d00-b95e-11eb-83bd-b1dd8615f217.png">
 
 
+
 Ensure the following features are enabled:
-* Public Bot
 * Requires OAuth2 Code Grant
 * Server Members Intent
 
-<img width="1393" alt="bot_settings2" src="https://user-images.githubusercontent.com/104095/119030012-37d98a00-b95e-11eb-83a7-ed474f7ac588.png">
+<img width="1392" alt="bot_settings" src="https://user-images.githubusercontent.com/104095/119157130-b7706300-ba09-11eb-8f91-b6d4757149b2.png">
+
+
+
+You can enable Public Bot if you want to install the app through the web UI but if this is a single team installation you may want to install it via Discord itself. In that case, disable the Public Bot feature.
