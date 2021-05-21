@@ -2,6 +2,8 @@
 
 To speed up app configuration, you can use the [[App Manifest]]. Make sure you replace `<your-karmachest-domain>` with the appropriate value before importing.
 
+The following instructions should produce the same result by editing app configuration manually.
+
 ## Basic Info
 
 First you'll want to setup the name of the app. You can provide anything you want, but `KarmaChest` is recommended. You can set the bot display name separately (see below) so don't worry if that name is not available. Enter a description such as `Team engagement through micro gratitude`. Select a color - the recommended default is blue (`#3491c7`).
