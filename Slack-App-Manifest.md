@@ -1,4 +1,4 @@
-The following App Manifest (BETA) may be used to speed up Slack App configuration.
+The following App Manifest may be used to speed up Slack App configuration.
 
 ```
 _metadata:
