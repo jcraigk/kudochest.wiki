@@ -75,7 +75,7 @@ Subscribe to the following Bot Events:
 * team_rename
 * user_change
 
-<img width="985" alt="bot_events1" src="https://user-images.githubusercontent.com/104095/118973878-04c7d400-b927-11eb-9a5d-9685ecdecb01.png">
+<img width="646" alt="bot_events1" src="https://user-images.githubusercontent.com/104095/119155160-b9392700-ba07-11eb-870d-246e3854145e.png">
 <img width="716" alt="bot_events2" src="https://user-images.githubusercontent.com/104095/118973886-05f90100-b927-11eb-8394-a478240197e7.png">
 
 
