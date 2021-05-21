@@ -1,4 +1,4 @@
-![Logo](https://user-images.githubusercontent.com/104095/119203626-5c119580-ba48-11eb-9632-80c75c8312df.png)
+![Logo](https://user-images.githubusercontent.com/104095/119203993-3c2ea180-ba49-11eb-811c-1f12d893b184.png)
 
 
 KarmaChest is a team engagement tool for Slack and Discord. Select a topic below for more information.
