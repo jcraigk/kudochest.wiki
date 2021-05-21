@@ -81,14 +81,14 @@ Subscribe to the following Bot Events:
 
 ## Interactivity & Shortcuts
 
-Enter the Interactivity Request URL as `https://<your-karmachest-domain>/hooks/slack/action`.
+Enter the "Request URL" as `https://<your-karmachest-domain>/hooks/slack/action`.
 
 <img width="993" alt="interactivity" src="https://user-images.githubusercontent.com/104095/118973979-1dd08500-b927-11eb-9dee-8a1888554cbf.png">
 
 
 ## Redirect URLs
 
-Add the following redirect URLs:
+Add the following Redirect URLs:
 
 * `https://<your-karmachest-domain>/oauth/slack_integration`
 * `https://<your-karmachest-domain>/oauth/callback/slack`
