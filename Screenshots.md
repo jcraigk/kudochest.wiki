@@ -1,6 +1,11 @@
-## Give karma using "++"
+## Giving karma
 
-![screenshot1](https://user-images.githubusercontent.com/104095/119150395-429a2a80-ba03-11eb-8d7b-0188eb9874da.png)
+<img width="696" alt="giving_karma1" src="https://user-images.githubusercontent.com/104095/119163762-9101f600-ba10-11eb-82d2-ddc497f95cce.png">
+<img width="703" alt="giving_karma2" src="https://user-images.githubusercontent.com/104095/119163773-92cbb980-ba10-11eb-8284-f21e51d1d035.png">
+<img width="1140" alt="giving_karma3" src="https://user-images.githubusercontent.com/104095/119163775-93645000-ba10-11eb-8298-d151d700cbdb.png">
+<img width="873" alt="giving_karma4" src="https://user-images.githubusercontent.com/104095/119163780-93fce680-ba10-11eb-9d1e-aad90a151116.png">
+<img width="765" alt="giving_karma5" src="https://user-images.githubusercontent.com/104095/119163782-952e1380-ba10-11eb-810a-22540c586134.png">
+
 
 ## Use "/karma" command for helpful dialog (Slack only)
 
