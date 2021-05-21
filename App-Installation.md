@@ -36,6 +36,6 @@ Note that all Slack interactions occur through their REST API and webhooks, wher
 
 ## Server Configuration
 
-After setting up the appropriate chat App, ensure you have the correct environment variables set on your web server. See https://github.com/jcraigk/karmachest#environment-variables
+After setting up the appropriate chat App(s), ensure you have the correct environment variables set on your server. See https://github.com/jcraigk/karmachest#environment-variables
 
-You may also want to adjust application settings. See https://github.com/jcraigk/karmachest#fine-tuning and https://github.com/jcraigk/karmachest#periodic-jobs
+You may also want to adjust application settings based on you organizational preferences. See https://github.com/jcraigk/karmachest#fine-tuning and https://github.com/jcraigk/karmachest#periodic-jobs
