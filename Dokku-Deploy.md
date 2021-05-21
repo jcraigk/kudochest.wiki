@@ -60,4 +60,4 @@ dokku postgres:link karmachest karmachest
 
 8. Use the [Dokku Redis Plugin](https://github.com/dokku/dokku-redis) for Redis. It's not necessary to backup Redis as it is used only for caching and performance.
 
-9. Clone the repo (https://github.com/jcraigk/karmachest) and push it to the `master` git branch on your new Dokku server. If you configured everything correctly, you should see the KarmaChest web UI when you load up the host in our browser.
+9. Clone the repo (https://github.com/jcraigk/karmachest) and push it to the `master` git branch on your new Dokku server. If you configured everything correctly, you should see the KarmaChest web UI when you load up the host in your browser.
