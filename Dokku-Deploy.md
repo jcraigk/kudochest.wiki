@@ -40,7 +40,7 @@ sudo chmod -R 777 /var/lib/dokku/data/storage/karmachest
 dokku storage:mount karmachest /var/lib/dokku/data/storage/karmachest:/storage
 
 # Set ENV
-dokku config:set karmachest <environment-var-string>
+dokku config:set karmachest <FOO=bar BAZ=foo etc>
 
 # Port forwarding
 dokku proxy:ports-add karmachest http:80:3000
