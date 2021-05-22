@@ -99,4 +99,12 @@ git remote add dokku dokku@<karmachest-host>:karmachest
 git push dokku master
 ```
 
-12. You can fine tune the Dokku deploy by editing the files in the `deploy/` folder. See [Dokku Process Management](https://dokku.com/docs/processes/process-management/) for more info.
+12. You can fine tune the Dokku deploy by editing the following files in the root path.
+
+```
+CHECKS
+DOKKU_SCALE
+Procfile
+```
+
+See [Dokku Process Management](https://dokku.com/docs/processes/process-management/) for more info.
