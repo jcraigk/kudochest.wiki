@@ -50,7 +50,7 @@ You must set `RAILS_ENV` to `production` in production environments.
 
 Provide the following to enable the web UI where app administration takes place. For local development, these will likely be `ASSET_HOST=http://localhost:3000` and `WEB_DOMAIN=localhost:3000`. Better yet, use an [ngrok](https://ngrok.com/) tunnel.
 
-For production deploys, using `karmachest` as a subdomain on your organization's primary domain probably makes sense, such as `karmachest.my-company.com`.
+For production deploys, it's recommended that `karmachest` be setup as a subdomain on your organization's primary domain, such as `karmachest.my-company.com`.
 
 ```
 ASSET_HOST
