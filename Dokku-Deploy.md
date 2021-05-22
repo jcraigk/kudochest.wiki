@@ -46,7 +46,7 @@ sudo chmod -R 777 /var/lib/dokku/data/storage/karmachest
 dokku storage:mount karmachest /var/lib/dokku/data/storage/karmachest:/storage
 
 # Port forwarding
-proxy:ports-set karmachest http:80:3000 https:443:3000
+dokku proxy:ports-set karmachest http:80:3000 https:443:3000
 ```
 
 7. Setup the necessary [Environment Variables](https://github.com/jcraigk/karmachest/wiki/Installation#environment-variables). You can set them all in one `dokku config:set`. Refer to the [Dokku docs](https://dokku.com/docs~v0.21.4/deployment/application-deployment/) for assistance. The following represents a bare minimum:
