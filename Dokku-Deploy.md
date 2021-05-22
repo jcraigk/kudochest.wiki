@@ -33,7 +33,7 @@ exit
 ssh <admin-user>@<karmachest-host>
 ```
 
-6. SSH into the Dokku host as `<admin-user>` and run the following commands.
+6. SSH into the Droplet as `<admin-user>` (or `root` if you skipped the last step) and run the following commands.
 
 ```
 # Create app
