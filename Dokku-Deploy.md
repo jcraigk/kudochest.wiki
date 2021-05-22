@@ -77,8 +77,10 @@ sudo dokku plugin:install https://github.com/dokku/dokku-postgres.git postgres
 dokku postgres:create karmachest
 dokku postgres:link karmachest karmachest
 
-# Automatic s3 backup (optional)
-
+# Optional S3 backups
+postgres:backup-auth karmachest <aws-access-key-id> <aws-secret-access-key> <aws-default-region>
+postgres:backup-schedule karmachest <schedule> <bucket-name>
+postgres:backup karmachest <bucket-name>
 ```
 
 9. Use the [Dokku Redis Plugin](https://github.com/dokku/dokku-redis) for Redis. It's not necessary to backup Redis as it is used only for caching.  When Redis gets linked to the app, the `REDIS_URL` environment variable gets set automatically.
