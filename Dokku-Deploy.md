@@ -50,7 +50,13 @@ dokku proxy:ports-remove karmachest http:3000:3000
 
 6. Use [LetsEncrypt](https://github.com/dokku/dokku-letsencrypt) if you need SSL encryption (required for Slack integration).
 
-7. Use the [Dokku Postgres Plugin](https://github.com/dokku/dokku-postgres) to create and connect the database. It's probably a good idea to schedule a daily S3 backup so your users never lose karma even in case of failures.
+```
+sudo dokku plugin:install https://github.com/dokku/dokku-letsencrypt.git
+letsencrypt:enable karmachest
+letsencrypt:auto-renew
+```
+
+7. Use the [Dokku Postgres Plugin](https://github.com/dokku/dokku-postgres) to create and connect the database. It's probably a good idea to schedule a daily S3 backup so your users never lose karma even in case of failures. When the database gets linked to the app, the `DATABASE_URL` environment variable gets set automatically.
 
 ```
 sudo dokku plugin:install https://github.com/dokku/dokku-postgres.git postgres
@@ -58,6 +64,12 @@ dokku postgres:create karmachest
 dokku postgres:link karmachest karmachest
 ```
 
-8. Use the [Dokku Redis Plugin](https://github.com/dokku/dokku-redis) for Redis. It's not necessary to backup Redis as it is used only for caching and performance.
+8. Use the [Dokku Redis Plugin](https://github.com/dokku/dokku-redis) for Redis. It's not necessary to backup Redis as it is used only for caching and performance.  When Redis gets linked to the app, the `REDIS_URL` environment variable gets set automatically.
 
-9. Clone the repo (https://github.com/jcraigk/karmachest) and push it to the `master` git branch on your new Dokku server. If you configured everything correctly, you should see the KarmaChest web UI when you load up the host in your browser.
+```
+sudo dokku plugin:install https://github.com/dokku/dokku-redis.git redis
+dokku redis:create karmachest
+dokku redis:link karmachest karmachest
+```
+
+9. Clone the repo (https://github.com/jcraigk/karmachest) and push it to the `master` git branch on your new Dokku server. If you configured everything correctly, you should see the KarmaChest login page when you load up the host in your browser.
