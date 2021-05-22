@@ -44,6 +44,8 @@ You may provide `RAILS_MASTER_KEY` or `config/master.key` (run `rails credential
 
 You may provide `REDIS_URL` or leave it blank for default `localhost:6379`.
 
+You must set `RAILS_ENV` to `production` in production environments.
+
 Provide the following to enable the web UI where app administration takes place. For local development, these will likely be `ASSET_HOST=http://localhost:3000` and `WEB_DOMAIN=localhost:3000`. Better yet, use an [ngrok](https://ngrok.com/) tunnel.
 
 For production deploys, using `karmachest` as a subdomain on your organization's primary domain probably makes sense, such as `karmachest.my-company.com`.
