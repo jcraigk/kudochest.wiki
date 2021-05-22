@@ -49,13 +49,17 @@ dokku storage:mount karmachest /var/lib/dokku/data/storage/karmachest:/storage
 dokku proxy:ports-set karmachest http:80:3000 https:443:3000
 ```
 
-7. Setup the necessary [Environment Variables](https://github.com/jcraigk/karmachest/wiki/Installation#environment-variables). You can set them all in one `dokku config:set`. Refer to the [Dokku docs](https://dokku.com/docs~v0.21.4/deployment/application-deployment/) for assistance. The following represents a bare minimum:
+7. Setup the necessary [Environment Variables](https://github.com/jcraigk/karmachest/wiki/Installation#environment-variables). You can set them all in one `dokku config:set`. Refer to the [Dokku docs](https://dokku.com/docs~v0.21.4/deployment/application-deployment/) for assistance. The following represents a bare minimum. You can generate a new master key by running `rails secret`.
 
 ```
-dokku config:set karmachest RAILS_ENV=production ASSET_HOST=https://<karmachest-host> WEB_DOMAIN=<karmachest-host>
+dokku config:set karmachest \
+  RAILS_ENV=production \
+  RAILS_MASTER_KEY=<master-key> \
+  ASSET_HOST=https://<karmachest-host> \
+  WEB_DOMAIN=<karmachest-host>
 ```
 
-Make sure these variables are set if integrating with Discord.
+Make sure the following variables are set if integrating with Discord.
 
 ```
 DISCORD_LISTENER_STARTUP_DELAY=15
