@@ -36,7 +36,7 @@ You may also host the Rails portion on an internal server, requiring VPN or othe
 Note that all Slack interactions occur through their REST API and webhooks, whereas most interactions for Discord are handled via WebSocket connection. So depending on your use case, you will be enabling Slack webhooks or running the Discord Gateway Listener. For multi-team installations, you may use both.
 
 
-## Environment variables
+## Environment Variables
 
 Environment variables may be provided in a `.env` file if developing locally.
 
