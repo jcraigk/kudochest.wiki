@@ -6,11 +6,11 @@ There are many ways to host the KarmaChest web components. The following is one 
 
 <img width="580" alt="create_droplet" src="https://user-images.githubusercontent.com/104095/119204651-d2af9280-ba4a-11eb-961a-5f9390e31d00.png">
 
-3. Enter the IP address of the droplet in your browser. The Dokku init screen should appear. See the [Marketplace Docs](https://marketplace.digitalocean.com/apps/dokku?ipAddress=198.199.74.180#getting-started) for more info. Set the desired hostname you'll configure in DNS or leave the IP address. Click "Finish Setup".
+3. You must assign a valid domain name to your server so that it can handle SSL traffic. For the best UX, setup a `karmachest` subdomain on your organization's DNS, such as `karmachest.my-company.com`, and point it at the new Droplet IP address. This domain name will be referred to as the `<karmachest-host>` below.
 
-Note: For the best user experience, setup a `karmachest` subdomain on your organization's DNS, such as `karmachest.my-company.com`. If you decide to leave the server accessible via IP only, replace `<karmachest-host>` in these docs with the IP address.
+4. Enter the IP address or `<karmachest-host>` of the Droplet in your browser. The Dokku init screen should appear. In the hostname field, enter the `<karmachest-host>` value. Click "Finish Setup".
 
-4. Optional security: you should disable root login via SSH. Replace `<admin-user>` with your desired username.
+5. Optional security: you should disable root login via SSH. Replace `<admin-user>` with your desired username.
 
 ```
 ssh root@<karmachest-host>
@@ -30,7 +30,7 @@ exit
 ssh <admin-user>@<karmachest-host>
 ```
 
-5. SSH into the Dokku host as `<admin-user>` and run the following commands.
+6. SSH into the Dokku host as `<admin-user>` and run the following commands.
 
 ```
 # Create app
@@ -48,7 +48,7 @@ dokku proxy:ports-add karmachest https:443:3000
 dokku proxy:ports-remove karmachest http:3000:3000
 ```
 
-6. Setup the necessary [Environment Variables](https://github.com/jcraigk/karmachest/wiki/Installation#environment-variables). You can set them all in one `dokku config:set`. Refer to the [Dokku docs](https://dokku.com/docs~v0.21.4/deployment/application-deployment/) for assistance.
+7. Setup the necessary [Environment Variables](https://github.com/jcraigk/karmachest/wiki/Installation#environment-variables). You can set them all in one `dokku config:set`. Refer to the [Dokku docs](https://dokku.com/docs~v0.21.4/deployment/application-deployment/) for assistance.
 
 ```
 dokku config:set karmachest <FOO=bar BAZ=foo etc>
@@ -61,7 +61,7 @@ DISCORD_LISTENER_STARTUP_DELAY=15
 DOKKU_WAIT_TO_RETIRE=10
 ```
 
-7. Use [LetsEncrypt](https://github.com/dokku/dokku-letsencrypt) if you need SSL encryption (required for Slack integration).
+8. Use [LetsEncrypt](https://github.com/dokku/dokku-letsencrypt) if you need SSL encryption (required for Slack integration).
 
 ```
 sudo dokku plugin:install https://github.com/dokku/dokku-letsencrypt.git
@@ -70,7 +70,7 @@ dokku letsencrypt:enable karmachest
 dokku letsencrypt:auto-renew
 ```
 
-8. Use the [Dokku Postgres Plugin](https://github.com/dokku/dokku-postgres) to create and link the database. You should schedule a daily S3 backup so your users never lose karma even in case of failures. When the database gets linked to the app, the `DATABASE_URL` environment variable gets set automatically.
+9. Use the [Dokku Postgres Plugin](https://github.com/dokku/dokku-postgres) to create and link the database. You should schedule a daily S3 backup so your users never lose karma even in case of failures. When the database gets linked to the app, the `DATABASE_URL` environment variable gets set automatically.
 
 ```
 sudo dokku plugin:install https://github.com/dokku/dokku-postgres.git postgres
@@ -83,7 +83,7 @@ postgres:backup-schedule karmachest <schedule> <bucket-name>
 postgres:backup karmachest <bucket-name>
 ```
 
-9. Use the [Dokku Redis Plugin](https://github.com/dokku/dokku-redis) for Redis. It's not necessary to backup Redis as it is used only for caching.  When Redis gets linked to the app, the `REDIS_URL` environment variable gets set automatically.
+10. Use the [Dokku Redis Plugin](https://github.com/dokku/dokku-redis) for Redis. It's not necessary to backup Redis as it is used only for caching.  When Redis gets linked to the app, the `REDIS_URL` environment variable gets set automatically.
 
 ```
 sudo dokku plugin:install https://github.com/dokku/dokku-redis.git redis
@@ -91,7 +91,7 @@ dokku redis:create karmachest
 dokku redis:link karmachest karmachest
 ```
 
-10. Clone the repo (https://github.com/jcraigk/karmachest) and push it to the `master` git branch on your new Dokku server. If you configured everything correctly, you should see the KarmaChest login page when you load up the host in your browser.
+11. Clone the repo (https://github.com/jcraigk/karmachest) and push it to the `master` git branch on your new Dokku server. If you configured everything correctly, you should see the KarmaChest login page when you load up the host in your browser.
 
 ```
 git remote add dokku dokku@<karmachest-host>:karmachest
