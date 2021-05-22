@@ -52,7 +52,7 @@ dokku proxy:ports-set karmachest http:80:3000 https:443:3000
 7. Setup the necessary [Environment Variables](https://github.com/jcraigk/karmachest/wiki/Installation#environment-variables). You can set them all in one `dokku config:set`. Refer to the [Dokku docs](https://dokku.com/docs~v0.21.4/deployment/application-deployment/) for assistance. The following represents a bare minimum:
 
 ```
-dokku config:set karmachest ASSET_HOST=https://<karmachest-host> WEB_DOMAIN=<karmachest-host>
+dokku config:set karmachest RAILS_ENV=production ASSET_HOST=https://<karmachest-host> WEB_DOMAIN=<karmachest-host>
 ```
 
 Make sure these variables are set if integrating with Discord.
