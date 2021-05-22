@@ -97,3 +97,5 @@ dokku redis:link karmachest karmachest
 git remote add dokku dokku@<karmachest-host>:karmachest
 git push dokku master
 ```
+
+13. You can fine tune the Dokku deploy by editing the files in the `deploy/` folder.
