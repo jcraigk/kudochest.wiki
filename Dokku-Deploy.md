@@ -10,7 +10,7 @@ There are many ways to host the KarmaChest web components. The following is one 
 
 4. Enter the IP address or `<karmachest-host>` of the Droplet in your browser. The Dokku init screen should appear. In the "Hostname" field, enter the value of `<karmachest-host>`. Leave "Use virtualhost naming for apps" disabled. Click "Finish Setup".
 
-<img width="645" alt="dokku_hostname" src="https://user-images.githubusercontent.com/104095/119223266-38346b00-baad-11eb-8b05-6b4364328c7a.png">
+<img width="649" alt="dokku_hostname" src="https://user-images.githubusercontent.com/104095/119223286-539f7600-baad-11eb-96ba-d2792f1f3312.png">
 
 
 5. Optional security step: you should disable root login via SSH. Replace `<admin-user>` with your desired username.
