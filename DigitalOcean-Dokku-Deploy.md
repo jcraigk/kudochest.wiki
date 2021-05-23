@@ -45,6 +45,9 @@ sudo mkdir -p /var/lib/dokku/data/storage/karmachest/response_images/cache
 sudo chmod -R 777 /var/lib/dokku/data/storage/karmachest
 dokku storage:mount karmachest /var/lib/dokku/data/storage/karmachest:/storage
 
+# Domain
+dokku domains:set karmachest <karmachest-host>
+
 # Port forwarding
 dokku proxy:ports-set karmachest http:80:3000 https:443:3000
 ```
