@@ -42,7 +42,7 @@ Environment variables may be provided in a `.env` file if developing locally.
 
 You may provide `DATABASE_URL` or `config/database.yml`.
 
-You may provide `RAILS_MASTER_KEY` or `config/master.key` (run `rails credentials:edit` to generate a new key).
+You must generate a secret with `rails secret` and assign it to `RAILS_SECRET_KEY_BASE`.
 
 You may provide `REDIS_URL` or leave it blank for default `localhost:6379`.
 
