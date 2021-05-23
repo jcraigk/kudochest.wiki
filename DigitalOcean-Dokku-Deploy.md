@@ -52,12 +52,12 @@ dokku domains:set karmachest <karmachest-host>
 dokku proxy:ports-set karmachest http:80:3000 https:443:3000
 ```
 
-7. Setup the necessary [Environment Variables](https://github.com/jcraigk/karmachest/wiki/Installation#environment-variables). You can set them all in one `dokku config:set`. Refer to the [Dokku docs](https://dokku.com/docs~v0.21.4/deployment/application-deployment/) for assistance. The following represents a bare minimum. You can generate a new master key by running `rails secret`.
+7. Setup the necessary [Environment Variables](https://github.com/jcraigk/karmachest/wiki/Installation#environment-variables). You can set them all in one `dokku config:set`. Refer to the [Dokku docs](https://dokku.com/docs~v0.21.4/deployment/application-deployment/) for assistance. The following represents a bare minimum. You can generate a new secret key base by running `rails secret`.
 
 ```
 dokku config:set karmachest \
   RAILS_ENV=production \
-  RAILS_MASTER_KEY=<master-key> \
+  RAILS_SECRET_KEY_BASE=<secret-key-base> \
   ASSET_HOST=https://<karmachest-host> \
   WEB_DOMAIN=<karmachest-host>
 ```
@@ -103,15 +103,7 @@ dokku letsencrypt:auto-renew
 ```
 
 
-11. Clone the repo (https://github.com/jcraigk/karmachest) and create a new master key
-
-```
-git clone https://github.com/jcraigk/karmachest
-cd karmachest
-rails credentials:edit
-```
-
-12. Commit your changes and push it to the `master` git branch on your new Dokku server.
+11. Clone the repo (https://github.com/jcraigk/karmachest) and push it to the `master` git branch on your new Dokku server.
 
 ```
 git remote add dokku dokku@<karmachest-host>:karmachest
