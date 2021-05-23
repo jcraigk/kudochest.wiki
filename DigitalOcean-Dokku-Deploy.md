@@ -103,12 +103,22 @@ dokku letsencrypt:auto-renew
 ```
 
 
-11. Clone the repo (https://github.com/jcraigk/karmachest) and push it to the `master` git branch on your new Dokku server. If you configured everything correctly, you should see the KarmaChest login page when you load up the host in your browser.
+11. Clone the repo (https://github.com/jcraigk/karmachest) and create a new master key
+
+```
+git clone https://github.com/jcraigk/karmachest
+cd karmachest
+rails credentials:edit
+```
+
+12. Commit your changes and push it to the `master` git branch on your new Dokku server.
 
 ```
 git remote add dokku dokku@<karmachest-host>:karmachest
 git push dokku master
 ```
+
+If you configured everything correctly, you should see the KarmaChest login page when you load up the host in your browser.
 
 12. You can tune the Dokku deploy by editing the following files in the root path.
 
