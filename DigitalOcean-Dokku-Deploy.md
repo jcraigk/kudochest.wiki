@@ -66,16 +66,8 @@ DISCORD_LISTENER_STARTUP_DELAY=15
 DOKKU_WAIT_TO_RETIRE=10
 ```
 
-8. Use [LetsEncrypt](https://github.com/dokku/dokku-letsencrypt) if you need SSL encryption (required for Slack integration).
 
-```
-sudo dokku plugin:install https://github.com/dokku/dokku-letsencrypt.git
-dokku config:set --no-restart karmachest DOKKU_LETSENCRYPT_EMAIL=<admin-email-address>
-dokku letsencrypt:enable karmachest
-dokku letsencrypt:auto-renew
-```
-
-9. Use the [Dokku Postgres Plugin](https://github.com/dokku/dokku-postgres) to create and link the database. You should schedule a daily S3 backup so your users never lose karma even in case of failures. When the database gets linked to the app, the `DATABASE_URL` environment variable gets set automatically.
+8. Use the [Dokku Postgres Plugin](https://github.com/dokku/dokku-postgres) to create and link the database. You should schedule a daily S3 backup so your users never lose karma even in case of failures. When the database gets linked to the app, the `DATABASE_URL` environment variable gets set automatically.
 
 ```
 sudo dokku plugin:install https://github.com/dokku/dokku-postgres.git postgres
@@ -88,13 +80,25 @@ postgres:backup-schedule karmachest <schedule> <bucket-name>
 postgres:backup karmachest <bucket-name>
 ```
 
-10. Use the [Dokku Redis Plugin](https://github.com/dokku/dokku-redis) for Redis. It's not necessary to backup Redis as it is used only for caching.  When Redis gets linked to the app, the `REDIS_URL` environment variable gets set automatically.
+
+9. Use the [Dokku Redis Plugin](https://github.com/dokku/dokku-redis) for Redis. It's not necessary to backup Redis as it is used only for caching.  When Redis gets linked to the app, the `REDIS_URL` environment variable gets set automatically.
 
 ```
 sudo dokku plugin:install https://github.com/dokku/dokku-redis.git redis
 dokku redis:create karmachest
 dokku redis:link karmachest karmachest
 ```
+
+
+10. Use [LetsEncrypt](https://github.com/dokku/dokku-letsencrypt) if you need SSL encryption (required for Slack integration).
+
+```
+sudo dokku plugin:install https://github.com/dokku/dokku-letsencrypt.git
+dokku config:set --no-restart karmachest DOKKU_LETSENCRYPT_EMAIL=<admin-email-address>
+dokku letsencrypt:enable karmachest
+dokku letsencrypt:auto-renew
+```
+
 
 11. Clone the repo (https://github.com/jcraigk/karmachest) and push it to the `master` git branch on your new Dokku server. If you configured everything correctly, you should see the KarmaChest login page when you load up the host in your browser.
 
@@ -103,7 +107,7 @@ git remote add dokku dokku@<karmachest-host>:karmachest
 git push dokku master
 ```
 
-12. You can fine tune the Dokku deploy by editing the following files in the root path.
+12. You can tune the Dokku deploy by editing the following files in the root path.
 
 ```
 CHECKS
