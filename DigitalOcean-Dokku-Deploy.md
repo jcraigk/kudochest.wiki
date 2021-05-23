@@ -103,16 +103,25 @@ dokku letsencrypt:auto-renew
 ```
 
 
-11. Clone the repo (https://github.com/jcraigk/karmachest) and push it to the `master` git branch on your new Dokku server.
+11. Clone the repo (https://github.com/jcraigk/karmachest) to your local machine. You'll need to compile assets and commit them before pushing to Dokku. See the [README](https://github.com/jcraigk/karmachest) for details on development dependencies.
+
+```
+bundle exec rails assets:precompile 
+git add ./public/packs --force
+git commit -m 'Add assets'
+```
+
+12. Push the build to the `master` git branch on your new Dokku server.
 
 ```
 git remote add dokku dokku@<karmachest-host>:karmachest
 git push dokku master
 ```
 
-If you configured everything correctly, you should see the KarmaChest login page when you load up the host in your browser.
+You should now see the KarmaChest login page when you visit <karmachest-host> in your browser.
 
-12. You can tune the Dokku deploy by editing the following files in the root path.
+
+12. You can tune the Dokku deploy by editing the following files in the root path of the repo.
 
 ```
 CHECKS
@@ -120,4 +129,4 @@ DOKKU_SCALE
 Procfile
 ```
 
-See [Dokku Process Management](https://dokku.com/docs/processes/process-management/) for more info.
+See [Dokku Process Management](https://dokku.com/docs/processes/process-management/) for help.
