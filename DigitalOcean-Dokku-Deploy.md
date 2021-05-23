@@ -52,7 +52,7 @@ dokku domains:set karmachest <karmachest-host>
 dokku proxy:ports-set karmachest http:80:3000 https:443:3000
 ```
 
-7. Setup the necessary [Environment Variables](https://github.com/jcraigk/karmachest/wiki/Installation#environment-variables). You can set them all in one `dokku config:set`. Refer to the [Dokku docs](https://dokku.com/docs~v0.21.4/deployment/application-deployment/) for assistance. The following represents a bare minimum. You can generate a new secret key base by running `rails secret`.
+7. Setup the necessary [Environment Variables](https://github.com/jcraigk/karmachest/wiki/Installation#environment-variables). The following represents a bare minimum. You can generate a new secret key base by running `rails secret`.
 
 ```
 dokku config:set karmachest \
