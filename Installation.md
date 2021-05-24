@@ -27,7 +27,7 @@ For a quick start guide, see [[DigitalOcean Dokku Deploy]].
 
 First, you'll need to host the KarmaChest Ruby on Rails app. You may host it on a public server, in which case you may want to restrict logins to only those from your organization. In `config/application.rb`, see the `config.user_email_domains` setting. Enter the domain(s) for your organization's email, such as `my-company.com` to restrict sign up and login to those email addresses.
 
-The KarmaChest server can handle multiple teams across multiple chat clients, but by default it assumes a single team installation. If you want to allow more than one installation, change `config.max_teams` in `config/application.rb. Installations occur on a "first come first serve" basis so as long as you are the first user to login to the website and install the app in your workspace, all other users who login will not be presented with the option to install as long as `config.max_teams` is kept at the default 1.
+The KarmaChest server can handle multiple teams across multiple chat clients, but by default it assumes a single team installation. If you want to allow more than one installation, change `config.max_teams` in `config/application.rb`. Installations occur on a "first come first serve" basis so as long as you are the first user to login to the website and install the app in your workspace, all other users who login will not be presented with the option to install as long as `config.max_teams` is kept at the default 1.
 
 You may also host the Rails portion on an internal server, requiring VPN or other network-based access. The only endpoints that need to be exposed to the web are:
 * Slack webhook endpoints (`https://<your-karmachest-domain/hooks/slack`) if you are integrating with Slack
