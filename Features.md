@@ -23,6 +23,7 @@ See [[Screenshots]] for visual references.
 * Weekly email reports
 * Dedicated karma log channel
 * Split karma evenly across group or channel members
+* Topics (types of karma) promote organizational values
 
 
 ## Slack-only features
