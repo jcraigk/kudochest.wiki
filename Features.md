@@ -33,6 +33,8 @@ See [[Screenshots]] for visual references.
 * Fast Acknowledgement
 
 
+## Help Command
+
 The following is the result of the in-chat `help` command:
 
 ```
