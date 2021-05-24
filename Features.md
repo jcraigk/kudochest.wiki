@@ -12,7 +12,7 @@ See [[Screenshots]] for visual references.
 * Text-based or GIF responses
 * Response themes
 * Web-based profiles/history
-* Throttle karma via tokens
+* Throttle karma via token dispersals
 * User level progression
 * Participation rewards
 * Leaderboards (text, graphical, and web-based)
