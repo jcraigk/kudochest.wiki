@@ -3,11 +3,19 @@
 
 KarmaChest is an open source team engagement tool for Slack and Discord written in Ruby on Rails.
 
+## Overview
+
 * [[Features]]
 * [[Screenshots]]
+
+## Setup
+
 * [[Installation]]
 * [[DigitalOcean Dokku Deploy]]
 * [[Slack App Setup]]
 * [[Discord App Setup]]
+
+## Maintenance
+
 * [[Administration]]
 * [[Onboarding]]
