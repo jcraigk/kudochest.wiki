@@ -21,8 +21,8 @@ Use the following avatar image or provide a custom one with your organization's 
 ## OAuth2
 
 Enter the following Redirect URLs:
-* `https://<your-karmachest-domain>/oauth/callback/discord`
-* `https://<your-karmachest-domain>/oauth/discord_integration`
+* `https://<karmachest-host>/oauth/callback/discord`
+* `https://<karmachest-host>/oauth/discord_integration`
 
 <img width="1387" alt="oauth2" src="https://user-images.githubusercontent.com/104095/119030255-7cfdbc00-b95e-11eb-889c-d8645853e502.png">
 
