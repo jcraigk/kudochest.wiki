@@ -6,11 +6,13 @@ There are many ways to host the KarmaChest web components. The following is one 
 
 <img width="580" alt="create_droplet" src="https://user-images.githubusercontent.com/104095/119204651-d2af9280-ba4a-11eb-961a-5f9390e31d00.png">
 
-3. You must assign a valid domain name to your server so that it can handle SSL traffic. For the best UX, setup a `karmachest` subdomain on your organization's DNS, such as `karmachest.my-company.com`, and point it at the new Droplet IP address. This full domain name (subdomain included) will be referred to as `<karmachest-host>` below.
 
-4. Enter the IP address or `<karmachest-host>` of the Droplet in your browser. The Dokku init screen should appear. In the "Hostname" field, enter the value of `<karmachest-host>`. Leave "Use virtualhost naming for apps" **disabled**. Click "Finish Setup".
+3. Enter the IP address of the Droplet in your browser. The Dokku init screen should appear. In the "Hostname" field, enter the value of `<karmachest-host>`. Leave "Use virtualhost naming for apps" **disabled**. Click "Finish Setup".
 
 <img width="649" alt="dokku_hostname" src="https://user-images.githubusercontent.com/104095/119223286-539f7600-baad-11eb-96ba-d2792f1f3312.png">
+
+
+4. You must assign a valid domain name to your server so that it can handle SSL traffic. For the best UX, setup a `karmachest` subdomain on your organization's DNS, such as `karmachest.my-company.com`, and point it at the new Droplet IP address. This full domain name (subdomain included) will be referred to as `<karmachest-host>` below.
 
 
 5. Optional security step: you should disable root login via SSH. Replace `<admin-user>` with your desired username.
