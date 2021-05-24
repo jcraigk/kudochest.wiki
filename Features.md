@@ -30,7 +30,7 @@ See [[Screenshots]] for visual references.
 * Modal for giving karma w/autocompletion for users, channels, and groups
 * "Give Karma" context menu action
 * Send responses to conversation threads
-* Fast Acknowledgement
+* Fast Acknowledgement (immediate response, edit response when result is available)
 
 
 ## Help Command
