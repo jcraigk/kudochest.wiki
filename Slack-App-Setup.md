@@ -2,7 +2,7 @@ To integrate KarmaChest with Slack, first you need a workspace where you have pe
 
 ## App Manifest
 
-To speed up app configuration, you can use the [[Slack App Manifest]]. Make sure you replace `<your-karmachest-domain>` with the appropriate value before importing.
+To speed up app configuration, you can use the [[Slack App Manifest]]. Make sure you replace `<karmachest-host>` with the appropriate value before importing.
 
 The following instructions should produce the same result by editing app configuration manually.
 
@@ -51,7 +51,7 @@ To enable the `User ++` context action, enter it with `reply_tip` Callback ID. D
 
 ## Event Subscriptions
 
-Enter the Request URL as `https://<your-karmachest-domain>/hooks/slack/event`.
+Enter the Request URL as `https://<karmachest-host>/hooks/slack/event`.
 
 Slack will send a challenge param and listen for it to be echoed back. Afterward, you may comment out `before_action :verify_challenge_param` in `app/controllers/hooks/slack/base_controller.rb` to save some processing on every Slack callback.
 
@@ -83,7 +83,7 @@ Subscribe to the following Bot Events:
 
 ## Interactivity & Shortcuts
 
-Enter the Request URL as `https://<your-karmachest-domain>/hooks/slack/action`.
+Enter the Request URL as `https://<karmachest-host>/hooks/slack/action`.
 
 <img width="993" alt="interactivity" src="https://user-images.githubusercontent.com/104095/118973979-1dd08500-b927-11eb-9dee-8a1888554cbf.png">
 
@@ -92,8 +92,8 @@ Enter the Request URL as `https://<your-karmachest-domain>/hooks/slack/action`.
 
 Add the following Redirect URLs:
 
-* `https://<your-karmachest-domain>/oauth/slack_integration`
-* `https://<your-karmachest-domain>/oauth/callback/slack`
+* `https://<karmachest-host>/oauth/slack_integration`
+* `https://<karmachest-host>/oauth/callback/slack`
 
 <img width="1001" alt="redirect_urls" src="https://user-images.githubusercontent.com/104095/118974006-27f28380-b927-11eb-8f10-cd926313298c.png">
 
@@ -126,7 +126,7 @@ Ensure the following OAuth Scopes are enabled:
 
 ## Select Menus
 
-Enter the following Options Load URL: `https://<your-karmachest-domain>/hooks/slack/options`
+Enter the following Options Load URL: `https://<karmachest-host>/hooks/slack/options`
 
 <img width="997" alt="select_menus" src="https://user-images.githubusercontent.com/104095/118974071-3fca0780-b927-11eb-97d4-75b8af6667a1.png">
 
