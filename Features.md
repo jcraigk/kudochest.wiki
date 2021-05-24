@@ -40,8 +40,8 @@ The following is the result of the `help` command in Slack:
 **Giving karma:**
  * `/karma` by itself for assistance (tip: use Tab key)
  * Type `@user++`, `@group++`, `#channel++`, or `#everyone++` where bot can hear
- * Type `@user:high_brightness:`, `@group:high_brightness:`, `#channel:high_brightness:`, or `#everyone:high_brightness:` where bot can hear
- * React with `:high_brightness:` where bot can hear
+ * Type `@user`:high_brightness:, `@group`:high_brightness:, `#channel`:high_brightness:, or `#everyone`:high_brightness: where bot can hear
+ * React with :high_brightness: where bot can hear
  * *User ++* Action ("..." menu on a user message)
 
 **Issuing commands:**
