@@ -2,7 +2,7 @@ There are many ways to host the KarmaChest web components. The following is one 
 
 1. Create an account at [Digital Ocean](https://www.digitalocean.com/)
 
-2. Create a new Droplet. Select the Marketplace tab and enter "dokku". Select the current Dokku build that appears. The $5/mo option should be fine for small teams. Select a datacenter and provide your SSH key so you can access the server.
+2. Create a new Droplet. Select the Marketplace tab and enter "dokku". Select the current Dokku build that appears (these instructions reflect Dokku 0.21.4 on Ubuntu 20.04). The $5/mo option should be fine for small teams. Select a datacenter and provide your SSH key so you can access the server.
 
 <img width="580" alt="create_droplet" src="https://user-images.githubusercontent.com/104095/119204651-d2af9280-ba4a-11eb-961a-5f9390e31d00.png">
 
