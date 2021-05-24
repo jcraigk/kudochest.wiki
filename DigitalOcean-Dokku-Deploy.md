@@ -120,7 +120,7 @@ git remote add dokku dokku@<karmachest-host>:karmachest
 git push dokku master
 ```
 
-You should now see the KarmaChest login page when you visit `<karmachest-host>` in your browser.
+After the deploy completes, you should see the KarmaChest login page when you visit `<karmachest-host>` in your browser.
 
 
 12. You can tune the Dokku deploy by editing the following files in the root path of the repo.
