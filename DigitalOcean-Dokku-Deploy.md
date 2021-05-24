@@ -8,7 +8,7 @@ There are many ways to host the KarmaChest web components. The following is one 
 
 3. You must assign a valid domain name to your server so that it can handle SSL traffic. For the best UX, setup a `karmachest` subdomain on your organization's DNS, such as `karmachest.my-company.com`, and point it at the new Droplet IP address. This full domain name (subdomain included) will be referred to as `<karmachest-host>` below.
 
-4. Enter the IP address or `<karmachest-host>` of the Droplet in your browser. The Dokku init screen should appear. In the "Hostname" field, enter the value of `<karmachest-host>`. Leave "Use virtualhost naming for apps" disabled. Click "Finish Setup".
+4. Enter the IP address or `<karmachest-host>` of the Droplet in your browser. The Dokku init screen should appear. In the "Hostname" field, enter the value of `<karmachest-host>`. Leave "Use virtualhost naming for apps" *disabled*. Click "Finish Setup".
 
 <img width="649" alt="dokku_hostname" src="https://user-images.githubusercontent.com/104095/119223286-539f7600-baad-11eb-96ba-d2792f1f3312.png">
 
