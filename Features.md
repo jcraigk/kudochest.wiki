@@ -44,10 +44,12 @@ Giving karma:
  * Type `@user:high_brightness:`, `@group:high_brightness:`, `#channel:high_brightness:`, or `#everyone:high_brightness:` where bot can hear
  * React with `:high_brightness:` where bot can hear
  * *User ++* Action ("..." menu on a user message)
+
 Issuing commands:
  * `/karma [keyword]`
  * `@KarmaChest [keyword]` where bot can hear
  * Direct message to @KarmaChest
+
 Command keywords:
  * `connect`  Connect your chat profile to your web account
  * `help`  You're looking at it!
