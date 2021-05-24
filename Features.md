@@ -37,7 +37,7 @@ See [[Screenshots]] for visual references.
 
 The following is the result of the in-chat `help` command:
 
-```
+
 Giving karma:
  * `/karma` by itself for assistance (tip: use Tab key)
  * Type `@user++`, `@group++`, `#channel++`, or `#everyone++` where bot can hear
@@ -63,4 +63,4 @@ Command keywords:
  * `shop`  See a list of claimable rewards
  * `claim [item]`  Claim a shop item by name
 See help on the web for more info
-```
+
