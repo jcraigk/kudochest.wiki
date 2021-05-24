@@ -113,7 +113,11 @@ git add ./public/packs --force
 git commit -m 'Add assets'
 ```
 
-12. Push the build to the `master` git branch on your new Dokku server.
+
+12. The `Procfile` in the root of the repo controls what processes get run by Dokku. If you do not need Discord integration, remove `listener: bin/discord_listener` and git add / git commit. You may also want to tweak details of the `CHECKS` and `DOKKU_SCALE` files. By default, one web process and one worker process will be run. See [Dokku Process Management](https://dokku.com/docs/processes/process-management/) for help.
+
+
+13. Push the build to the `master` git branch on your new Dokku server.
 
 ```
 git remote add dokku dokku@<karmachest-host>:karmachest
@@ -121,14 +125,3 @@ git push dokku master
 ```
 
 After the deploy completes, you should see the KarmaChest login page when you visit `<karmachest-host>` in your browser.
-
-
-12. You can tune the Dokku deploy by editing the following files in the root path of the repo.
-
-```
-CHECKS
-DOKKU_SCALE
-Procfile
-```
-
-See [Dokku Process Management](https://dokku.com/docs/processes/process-management/) for help.
