@@ -35,17 +35,16 @@ See [[Screenshots]] for visual references.
 
 ## Help Command
 
-The following is the result of the in-chat `help` command:
+The following is the result of the `help` command in Slack:
 
-
-Giving karma:
+**Giving karma:**
  * `/karma` by itself for assistance (tip: use Tab key)
  * Type `@user++`, `@group++`, `#channel++`, or `#everyone++` where bot can hear
  * Type `@user:high_brightness:`, `@group:high_brightness:`, `#channel:high_brightness:`, or `#everyone:high_brightness:` where bot can hear
  * React with `:high_brightness:` where bot can hear
  * *User ++* Action ("..." menu on a user message)
 
-Issuing commands:
+**Issuing commands:**
  * `/karma [keyword]`
  * `@KarmaChest [keyword]` where bot can hear
  * Direct message to @KarmaChest
