@@ -31,3 +31,34 @@ See [[Screenshots]] for visual references.
 * "Give Karma" context menu action
 * Send responses to conversation threads
 * Fast Acknowledgement
+
+
+The following is the result of the in-chat `help` command:
+
+```
+Giving karma:
+ * `/karma` by itself for assistance (tip: use Tab key)
+ * Type `@user++`, `@group++`, `#channel++`, or `#everyone++` where bot can hear
+ * Type `@user:high_brightness:`, `@group:high_brightness:`, `#channel:high_brightness:`, or `#everyone:high_brightness:` where bot can hear
+ * React with `:high_brightness:` where bot can hear
+ * *User ++* Action ("..." menu on a user message)
+Issuing commands:
+ * `/karma [keyword]`
+ * `@KarmaChest [keyword]` where bot can hear
+ * Direct message to @KarmaChest
+Command keywords:
+ * `connect`  Connect your chat profile to your web account
+ * `help`  You're looking at it!
+ * `levels`  See a chart mapping karma to levels
+ * `me`  See your current stats
+ * `mute`  Disable unsolicited direct messages
+ * `settings`  See app configuration (set by admin)
+ * `stats [@user]`  See another user's stats (minus private stuff)
+ * `top`  See the leaderboard of karma earners
+ * `topics`  See all karma topics
+ * `undo`  Revoke karma you just gave
+ * `unmute`  Enable unsolicited direct messages
+ * `shop`  See a list of claimable rewards
+ * `claim [item]`  Claim a shop item by name
+See help on the web for more info
+```
