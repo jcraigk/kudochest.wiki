@@ -92,7 +92,7 @@
 
 <img width="1378" alt="level_progression" src="https://user-images.githubusercontent.com/104095/119176154-9581db00-ba1f-11eb-93c1-5fccb522f5d6.png">
 
-## Reports
+## Weekly Email Reports
 
 <img width="1368" alt="reports" src="https://user-images.githubusercontent.com/104095/119176156-9581db00-ba1f-11eb-9330-9b0ff6032d49.png">
 
