@@ -40,13 +40,13 @@ Note that all Slack interactions occur through their REST API and webhooks, wher
 
 Environment variables may be provided in a `.env` file if developing locally.
 
-You may provide `DATABASE_URL` or `config/database.yml`.
-
-You must generate a secret with `rails secret` and assign it to `RAILS_SECRET_KEY_BASE`.
-
-You may provide `REDIS_URL` or leave it blank for default `localhost:6379`.
+First, you must generate a secret with `rails secret` and assign it to `RAILS_SECRET_KEY_BASE`.
 
 You must set `RAILS_ENV` to `production` in production environments.
+
+You may provide `DATABASE_URL` or `config/database.yml`.
+
+You may provide `REDIS_URL` or leave it blank for default `localhost:6379`.
 
 Provide the following to enable the web UI where app administration takes place. For local development, these will likely be `ASSET_HOST=http://localhost:3000` and `WEB_DOMAIN=localhost:3000`. Better yet, use an [ngrok](https://ngrok.com/) tunnel.
 
