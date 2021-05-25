@@ -80,7 +80,7 @@
 
 <img width="1362" alt="reset_karma" src="https://user-images.githubusercontent.com/104095/119176146-931f8100-ba1f-11eb-9234-6c04814c2ea6.png">
 
-## Import Karma
+## Import/Export Karma
 
 <img width="1367" alt="import_export" src="https://user-images.githubusercontent.com/104095/119176151-9450ae00-ba1f-11eb-9636-ed926479898c.png">
 
