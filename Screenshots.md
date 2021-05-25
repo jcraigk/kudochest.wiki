@@ -11,7 +11,7 @@
 
 
 
-## User Menu (Admin view)
+## User Menu (Admin View)
 
 <img width="243" alt="user_menu" src="https://user-images.githubusercontent.com/104095/119169578-096bb580-ba17-11eb-8871-3a9e2b5dfa64.png">
 
