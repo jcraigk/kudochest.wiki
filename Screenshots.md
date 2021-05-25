@@ -5,7 +5,7 @@
 <img width="1154" alt="login_page" src="https://user-images.githubusercontent.com/104095/119164030-d7efeb80-ba10-11eb-9b32-216bb514b5bc.png">
 
 
-## Landing page (initial login)
+## Landing Page
 
 <img width="785" alt="Screen Shot 2021-05-24 at 10 33 51 PM" src="https://user-images.githubusercontent.com/104095/119444475-2981ca00-bce0-11eb-9008-ab3fe9294611.png">
 
