@@ -72,10 +72,36 @@ Within each tab, you can hover over the question mark icons to receive more deta
 
 # Moderation
 
+## Browse Karma
+
+All karma can be browsed, searched, and deleted by the administrator. 
+
+<img width="1366" alt="Screen Shot 2021-05-25 at 3 02 33 PM" src="https://user-images.githubusercontent.com/104095/119574928-12d48500-bd6b-11eb-92ae-c783cf6ea9c8.png">
+
 ## Manage Shop
 
-## Browse Karma
+
+Loot can be added and edited on the Manage Loot tab.
+
+<img width="1263" alt="Screen Shot 2021-05-25 at 3 10 18 PM" src="https://user-images.githubusercontent.com/104095/119575095-5af3a780-bd6b-11eb-88d1-b76baf71de6f.png">
+<img width="1238" alt="Screen Shot 2021-05-25 at 3 13 14 PM" src="https://user-images.githubusercontent.com/104095/119575331-be7dd500-bd6b-11eb-9d29-72948fa0e961.png">
+
+Claims can be viewed and fulfilled on the Manage Claims tab.
+
+<img width="1258" alt="Screen Shot 2021-05-25 at 3 10 26 PM" src="https://user-images.githubusercontent.com/104095/119575151-6fd03b00-bd6b-11eb-82fd-683affceb7b4.png">
+<img width="1240" alt="Screen Shot 2021-05-25 at 3 13 45 PM" src="https://user-images.githubusercontent.com/104095/119575369-d0f80e80-bd6b-11eb-99c1-908fe0ec212f.png">
+
 
 ## Manage Topics
 
+Topics can be browsed, searched, filtered, created, edited, and deleted.
+
+<img width="1242" alt="Screen Shot 2021-05-25 at 3 11 41 PM" src="https://user-images.githubusercontent.com/104095/119575253-98f0cb80-bd6b-11eb-8764-356cbbf124ea.png">
+<img width="1240" alt="Screen Shot 2021-05-25 at 3 12 40 PM" src="https://user-images.githubusercontent.com/104095/119575292-aad26e80-bd6b-11eb-99ab-8705210d1c4c.png">
+
+
 ## Bonus Calculator
+
+The Bonus Calculator can produce an Excel spreadsheet that is useful for calculating salary bonuses based on karma.
+
+<img width="1236" alt="Screen Shot 2021-05-25 at 3 14 17 PM" src="https://user-images.githubusercontent.com/104095/119575427-e53c0b80-bd6b-11eb-8a49-864c83aa3c01.png">
