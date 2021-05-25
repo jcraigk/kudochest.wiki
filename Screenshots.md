@@ -14,11 +14,6 @@
 ![screenshot2](https://user-images.githubusercontent.com/104095/119150402-43cb5780-ba03-11eb-8f1c-29ad198ce0a6.png)
 
 
-## Action Menu "..." (Slack only)
-
-![screenshot3](https://user-images.githubusercontent.com/104095/119150403-4463ee00-ba03-11eb-8df0-3e199aa25ce7.png)
-
-
 ## GIF Responses
 
 ![day](https://user-images.githubusercontent.com/104095/119150697-89882000-ba03-11eb-9e9a-de98a989b72b.gif)
@@ -35,6 +30,13 @@
 ## Web Login
 
 <img width="1154" alt="login_page" src="https://user-images.githubusercontent.com/104095/119164030-d7efeb80-ba10-11eb-9b32-216bb514b5bc.png">
+
+
+## Landing page (initial login)
+
+<img width="785" alt="Screen Shot 2021-05-24 at 10 33 51 PM" src="https://user-images.githubusercontent.com/104095/119444475-2981ca00-bce0-11eb-9008-ab3fe9294611.png">
+
+
 
 ## User Menu (Admin view)
 
