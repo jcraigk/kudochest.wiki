@@ -9,7 +9,7 @@ See [[Screenshots]] for visual references.
 
 * Give karma by chatting "++"
 * Give karma with emoji reactions
-* Text-based or GIF responses
+* Text-based or GIF bot responses
 * Response themes
 * Web-based profiles/history
 * Throttle karma via token dispersals
@@ -23,6 +23,7 @@ See [[Screenshots]] for visual references.
 * Weekly email reports
 * Dedicated karma log channel
 * Split karma evenly across group or channel members
+* Control precise karma increment (hundredths, tenths, whole points, etc)
 * Topics (types of karma) promote organizational values
 
 
