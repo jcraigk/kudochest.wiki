@@ -9,12 +9,14 @@ See [[Screenshots]] for visual references.
 
 * Give karma by chatting "++"
 * Give karma with emoji reactions
+* Give karma with inline emoji
+* Personalized notes on karma gifts
 * Text-based or GIF bot responses
 * Response themes
 * Web-based profiles/history
 * Throttle karma via token dispersals
 * User level progression
-* Participation rewards
+* Participation rewards (karma giving streaks)
 * Leaderboards (text, graphical, and web-based)
 * Real-Time Wallboard for common work area display
 * Web-based administration and moderation
@@ -25,6 +27,7 @@ See [[Screenshots]] for visual references.
 * Split karma evenly across group or channel members
 * Control precise karma increment (hundredths, tenths, whole points, etc)
 * Topics (types of karma) promote organizational values
+* Import or export karma data via CSV files
 
 
 ## Slack-only features
@@ -33,7 +36,7 @@ See [[Screenshots]] for visual references.
 * "User ++" context menu action
 * Send responses to conversation threads
 * Fast Acknowledgement (immediate response, bot edits response when result is available)
-
+* Auto-join new channels
 
 ## Help Command
 
