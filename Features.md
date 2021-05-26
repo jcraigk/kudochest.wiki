@@ -55,7 +55,7 @@ The following is the result of using the `/karma help` command in Slack:
  * `@KarmaChest [keyword]` where bot can hear
  * Direct message to @KarmaChest
 
-Command keywords:
+**Command keywords:**
  * `connect`  Connect your chat profile to your web account
  * `help`  You're looking at it!
  * `levels`  See a chart mapping karma to levels
