@@ -2,8 +2,7 @@
 &nbsp;  
 &nbsp;  
 
-KarmaChest is an open source team engagement tool for Slack and Discord written in Ruby on Rails. Its UX consists of a chat bot and a web UI.
-&nbsp;  
+KarmaChest is an open source team engagement tool for Slack and Discord written in Ruby on Rails.
 &nbsp;  
 
 ## Overview
