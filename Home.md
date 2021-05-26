@@ -11,6 +11,7 @@ KarmaChest is an open source team engagement tool for Slack and Discord written 
 * [[Features]]
 * [[Screenshots]]
 &nbsp;  
+&nbsp;   
 
 ## Setup
 
@@ -19,9 +20,9 @@ KarmaChest is an open source team engagement tool for Slack and Discord written 
 * [[Slack App Setup]]
 * [[Discord App Setup]]
 &nbsp;  
+&nbsp;  
 
 ## Maintenance
 
 * [[Administration]]
 * [[Onboarding]]
-&nbsp;  
