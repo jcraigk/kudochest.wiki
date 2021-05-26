@@ -59,17 +59,6 @@ Within each tab, you can hover over the question mark icons to receive more deta
 <img width="1372" alt="giving_streaks" src="https://user-images.githubusercontent.com/104095/119176158-96b30800-ba1f-11eb-8bfa-b698fc0fdd75.png">
 
 
-
-## Bot Presence
-
-<img width="1375" alt="bot_presence" src="https://user-images.githubusercontent.com/104095/119176031-7125fe80-ba1f-11eb-8f17-726eefbc6c91.png">
-
-
-## Bot Responses
-
-<img width="1370" alt="bot_responses" src="https://user-images.githubusercontent.com/104095/119176058-7aaf6680-ba1f-11eb-8549-ae8fb3c79004.png">
-
-
 # Moderation
 
 ## Browse Karma
