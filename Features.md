@@ -3,6 +3,8 @@
 **KarmaChest** is a team engagement tool for **Slack** and **Discord**. It allows users within a workspace to give each other karma points that accrue over time. A karma point represents a token of appreciation or recognition for a job well done. Users can view their profile, browse their history, and access leaderboards on the web or within the chat client. App settings and moderation tools are provided via web UI.
 
 See [[Screenshots]] for visual references.
+&nbsp;  
+&nbsp;  
 
 
 ## Common Features (Slack and Discord)
@@ -28,6 +30,8 @@ See [[Screenshots]] for visual references.
 * Control precise karma increment (hundredths, tenths, whole points, etc)
 * Topics (types of karma) to promote organizational values
 * Import or export data using CSV files
+&nbsp;  
+&nbsp;  
 
 
 ## Slack-only features
@@ -37,6 +41,8 @@ See [[Screenshots]] for visual references.
 * Send responses in conversation threads
 * Fast Acknowledgement (bot responds immediately and updates when result is available)
 * Auto-join new channels
+&nbsp;  
+&nbsp;  
 
 
 ## Help Command
