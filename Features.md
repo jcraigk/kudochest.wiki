@@ -41,7 +41,7 @@ See [[Screenshots]] for visual references.
 
 ## Help Command
 
-The following is the result of using the `help` command in Slack:
+The following is the result of using the `/karma help` command in Slack:
 
 **Giving karma:**
  * `/karma` by itself for assistance (tip: use Tab key)
