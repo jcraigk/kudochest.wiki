@@ -19,7 +19,7 @@ First, you'll need to setup the chat client App at their website:
 The web server will be running the following components. You can split these out into different servers if you wish, but for single team installations, it is not recommended.
 * Postgres
 * Redis
-* Rails web server
+* Rails (Puma) web server
 * Sidekiq server
 * Discord Gateway Listener (only if integrating with Discord)
 
