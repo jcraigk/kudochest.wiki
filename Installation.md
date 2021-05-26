@@ -4,6 +4,8 @@ Setting up KarmaChest for your organization requires the following:
 * A Slack or Discord workspace where you have permission to install apps
 * A Slack or Discord App to act as the bot
 * A web server running the Ruby on Rails app and dependencies (https://github.com/jcraigk/karmachest)
+&nbsp;  
+&nbsp;  
 
 
 ## Chat App
@@ -12,6 +14,8 @@ First, you'll need to setup the chat client App at their website:
 
 * [[Slack App Setup]]
 * [[Discord App Setup]]
+&nbsp;  
+&nbsp;  
 
 
 ## Web Server
@@ -34,6 +38,8 @@ You may also host the Rails portion on an internal server, requiring VPN or othe
 * OAuth callback endpoints (`https://<your-karmachest-domain/oauth`) if you are supporting OAuth logins
 
 Note that all Slack interactions occur through their REST API and webhooks, whereas most interactions for Discord are handled via WebSocket connection. So depending on your use case, you will be enabling Slack webhooks or running the Discord Gateway Listener. For multi-team installations, you may use both.
+&nbsp;  
+&nbsp;  
 
 
 ## Environment Variables
@@ -112,6 +118,7 @@ RESPONSE_IMAGE_AWS_SECRET_ACCESS_KEY
 RESPONSE_IMAGE_HOST
 ```
 
+
 ## Security
 
 In `config/application.rb` you'll want to ensure that the Access Control section reflects the best configuration for your deploy.
@@ -119,16 +126,22 @@ In `config/application.rb` you'll want to ensure that the Access Control section
 For single-team installs, leave `config.max_teams` at the default 1. After the first install occurs, no other users will be prompted to install when they login. Alternatively, if you want to administrate multiple KarmaChest installs from a single server, increase `config.max_teams`.
 
 If you are hosting the app on a public web server and your organization uses a dedicated email domain such as `my-company.com`, consider limiting logins to emails at that domain using the `config.user_email_domains` array. This will automatically disable all OAuth integrations if any domains are specified.
+&nbsp;  
+&nbsp;  
 
 
 ## Fine Tuning
 
 Most of the app's basic settings are configured in `config/application.rb`. It is worth browsing the list of configuration options to get a sense of the features and to help debug issues that may arise.
+&nbsp;  
+&nbsp;  
 
 
 ## Periodic Jobs
 
 You'll want to configure when `WeeklyReport::RecurrentWorker` runs in `config/sidekiq.yml` or disable it. The weekly report requires working SMTP configuration (see above).
+&nbsp;  
+&nbsp;  
 
 
 ## Administration
@@ -140,7 +153,8 @@ For a detailed guide, see [[Administration]].
 Just like any other user, you may use the `connect` command to connect your profile so that your dashboard displays your progress.
 
 If you want to install the app in multiple workspaces under the same admin login, go to "App Settings" and click the team name in the upper left, then click "Install KarmaChest" or visit `https://<your-karmachest-domain>/teams/new`. Ensure that `config.max_teams` is greater than 1 in `config/application.rb`.
-
+&nbsp;  
+&nbsp;  
 
 ## Onboarding
 
