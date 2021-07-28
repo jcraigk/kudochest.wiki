@@ -5,7 +5,7 @@ _metadata:
   major_version: 1
   minor_version: 1
 display_information:
-  name: KarmaChest
+  name: KudoChest
   description: Team engagement through micro gratitude
   background_color: "#3491c7"
 features:
@@ -14,23 +14,23 @@ features:
     messages_tab_enabled: true
     messages_tab_read_only_enabled: false
   bot_user:
-    display_name: KarmaChest
+    display_name: KudoChest
     always_online: true
   shortcuts:
     - name: User ++
       type: message
       callback_id: reply_tip
-      description: Give 1 karma to the author of the message
+      description: Give a kudo to the author of the message
   slash_commands:
-    - command: /karma
-      url: https://<your-karmachest-domain>/hooks/slack/command
-      description: Interact with KarmaChest
+    - command: /kudos
+      url: https://<your-kudochest-domain>/hooks/slack/command
+      description: Interact with KudoChest
       usage_hint: "[help]"
       should_escape: true
 oauth_config:
   redirect_urls:
-    - https://<your-karmachest-domain>/oauth/slack_integration
-    - https://<your-karmachest-domain>/oauth/callback/slack
+    - https://<your-kudochest-domain>/oauth/slack_integration
+    - https://<your-kudochest-domain>/oauth/callback/slack
   scopes:
     user:
       - identity.basic
@@ -58,7 +58,7 @@ oauth_config:
       - files:write
 settings:
   event_subscriptions:
-    request_url: https://<your-karmachest-domain>/hooks/slack/event
+    request_url: https://<your-kudochest-domain>/hooks/slack/event
     bot_events:
       - app_home_opened
       - app_uninstalled
@@ -80,9 +80,9 @@ settings:
       - user_change
   interactivity:
     is_enabled: true
-    request_url: https://<your-karmachest-domain>/hooks/slack/action
-    message_menu_options_url: https://<your-karmachest-domain>/hooks/slack/options
+    request_url: https://<your-kudochest-domain>/hooks/slack/action
+    message_menu_options_url: https://<your-kudochest-domain>/hooks/slack/options
   org_deploy_enabled: false
   socket_mode_enabled: false
-  is_hosted: false
+  token_rotation_enabled: false
 ```
