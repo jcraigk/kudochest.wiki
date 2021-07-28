@@ -1,8 +1,8 @@
 # Accounts vs Teams
 
-A single KarmaChest server can handle multiple Slack/Discord teams. All teams may be associated with a single admin account or kept separate. To install the app into multiple workspaces from a single account, login to an account that is already admin for a workspace and go to "App Settings" and click the team name in the upper left, then click "Install KarmaChest" or visit `https://<your-karmachest-domain>/teams/new`. Ensure that `config.max_teams` is greater than 1 in `config/application.rb`. Alternatively, you may create a new user and then go through the installation process for each team you want to administrate.
+A single KudoChest server can handle multiple Slack/Discord teams. All teams may be associated with a single admin account or kept separate. To install the app into multiple workspaces from a single account, login to an account that is already admin for a workspace and go to "App Settings" and click the team name in the upper left, then click "Install KudoChest" or visit `https://<your-kudochest-domain>/teams/new`. Ensure that `config.max_teams` is greater than 1 in `config/application.rb`. Alternatively, you may create a new user and then go through the installation process for each team you want to administrate.
 
-Any user who first installs KarmaChest into a given workspace (Slack or Discord) becomes the sole administrator. After signing into the website and clicking the "Add to Slack" or "Add to Discord" button, you will be redirected to the third party to confirm. If you have permission to install the app, you will be redirected to your web server. You now have access to administration and moderation tools.
+Any user who first installs KudoChest into a given workspace (Slack or Discord) becomes the sole administrator. After signing into the website and clicking the "Add to Slack" or "Add to Discord" button, you will be redirected to the third party to confirm. If you have permission to install the app, you will be redirected to your web server. You now have access to administration and moderation tools.
 
 # App Settings
 
@@ -18,7 +18,7 @@ Within each tab, you can hover over the question mark icons to receive more deta
 ## Bot Responses
 <img width="1370" alt="bot_responses" src="https://user-images.githubusercontent.com/104095/119176119-8d29a000-ba1f-11eb-95fe-9b7537189e61.png">
 
-## Giving Karma
+## Giving Kudos
 
 <img width="1373" alt="giving_karma" src="https://user-images.githubusercontent.com/104095/119176123-8dc23680-ba1f-11eb-9bb8-f857658eee93.png">
 
@@ -26,15 +26,15 @@ Within each tab, you can hover over the question mark icons to receive more deta
 
 <img width="1373" alt="emoji" src="https://user-images.githubusercontent.com/104095/119176126-8e5acd00-ba1f-11eb-956b-a20b86044905.png">
 
-## Karma Limits
+## Throttling
 
 <img width="1372" alt="karma_limits" src="https://user-images.githubusercontent.com/104095/119176129-8ef36380-ba1f-11eb-9e96-4ba3fbb92678.png">
 
-## Reset Karma
+## Reset Kudos
 
 <img width="1362" alt="reset_karma" src="https://user-images.githubusercontent.com/104095/119176146-931f8100-ba1f-11eb-9234-6c04814c2ea6.png">
 
-## Import Karma
+## Import Kudos
 
 <img width="1367" alt="import_export" src="https://user-images.githubusercontent.com/104095/119176151-9450ae00-ba1f-11eb-9636-ed926479898c.png">
 
@@ -61,9 +61,9 @@ Within each tab, you can hover over the question mark icons to receive more deta
 
 # Moderation
 
-## Browse Karma
+## Browse Kudos
 
-All karma can be browsed, searched, and deleted by the administrator. 
+All kudos can be browsed, searched, and deleted by the administrator. 
 
 <img width="1366" alt="Screen Shot 2021-05-25 at 3 02 33 PM" src="https://user-images.githubusercontent.com/104095/119574928-12d48500-bd6b-11eb-92ae-c783cf6ea9c8.png">
 
@@ -91,6 +91,6 @@ Topics can be browsed, searched, filtered, created, edited, and deleted.
 
 ## Bonus Calculator
 
-The Bonus Calculator can produce an Excel spreadsheet that is useful for calculating salary bonuses based on karma.
+The Bonus Calculator can produce an Excel spreadsheet that is useful for calculating salary bonuses based on kudos.
 
 <img width="1236" alt="Screen Shot 2021-05-25 at 3 14 17 PM" src="https://user-images.githubusercontent.com/104095/119575427-e53c0b80-bd6b-11eb-8a49-864c83aa3c01.png">
