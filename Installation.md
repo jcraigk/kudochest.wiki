@@ -1,9 +1,9 @@
 ## Components
 
-Setting up KarmaChest for your organization requires the following:
+Setting up KudoChest for your organization requires the following:
 * A Slack or Discord workspace where you have permission to install apps
 * A Slack or Discord App to act as the bot
-* A web server running the Ruby on Rails app and dependencies (https://github.com/jcraigk/karmachest)
+* A web server running the Ruby on Rails app and dependencies (https://github.com/jcraigk/kudochest)
 &nbsp;  
 &nbsp;  
 
@@ -29,13 +29,13 @@ The web server will be running the following components. You can split these out
 
 For a quick start guide, see [[DigitalOcean Dokku Deploy]]. 
 
-First, you'll need to host the KarmaChest Ruby on Rails app. You may host it on a public server, in which case you may want to restrict logins to only those from your organization. In `config/application.rb`, see the `config.user_email_domains` setting. Enter the domain(s) for your organization's email, such as `my-company.com` to restrict sign up and login to those email addresses.
+First, you'll need to host the KudoChest Ruby on Rails app. You may host it on a public server, in which case you may want to restrict logins to only those from your organization. In `config/application.rb`, see the `config.user_email_domains` setting. Enter the domain(s) for your organization's email, such as `my-company.com` to restrict sign up and login to those email addresses.
 
-The KarmaChest server can handle multiple teams across multiple chat clients, but by default it assumes a single team installation. If you want to allow more than one installation, change `config.max_teams` in `config/application.rb`. Installations occur on a "first come first serve" basis so as long as you are the first user to login to the website and install the app in your workspace, all other users who login will not be presented with the option to install as long as `config.max_teams` is kept at the default 1.
+The KudoChest server can handle multiple teams across multiple chat clients, but by default it assumes a single team installation. If you want to allow more than one installation, change `config.max_teams` in `config/application.rb`. Installations occur on a "first come first serve" basis so as long as you are the first user to login to the website and install the app in your workspace, all other users who login will not be presented with the option to install as long as `config.max_teams` is kept at the default 1.
 
 You may also host the Rails portion on an internal server, requiring VPN or other network-based access. The only endpoints that need to be exposed to the web are:
-* Slack webhook endpoints (`https://<your-karmachest-domain/hooks/slack`) if you are integrating with Slack
-* OAuth callback endpoints (`https://<your-karmachest-domain/oauth`) if you are supporting OAuth logins
+* Slack webhook endpoints (`https://<your-kudochest-domain/hooks/slack`) if you are integrating with Slack
+* OAuth callback endpoints (`https://<your-kudochest-domain/oauth`) if you are supporting OAuth logins
 
 Note that all Slack interactions occur through their REST API and webhooks, whereas most interactions for Discord are handled via WebSocket connection. So depending on your use case, you will be enabling Slack webhooks or running the Discord Gateway Listener. For multi-team installations, you may use both.
 &nbsp;  
@@ -56,7 +56,7 @@ You may provide `REDIS_URL` or leave it blank for default `localhost:6379`.
 
 Provide the following to enable the web UI where app administration takes place. For local development, these will likely be `ASSET_HOST=http://localhost:3000` and `WEB_DOMAIN=localhost:3000`. Better yet, use an [ngrok](https://ngrok.com/) tunnel.
 
-For production deploys, a sensible solution would be to use a subdomain on your organization's primary domain, such as `karmachest.my-company.com` or `karma.my-company.com`.
+For production deploys, a sensible solution would be to use a subdomain on your organization's primary domain, such as `kudochest.my-company.com` or `kudos.my-company.com`.
 
 ```
 ASSET_HOST
@@ -79,7 +79,7 @@ SIDEKIQ_USERNAME
 SIDEKIQ_PASSWORD
 ```
 
-If you are working on Slack integration, create a Slack App specifically for development and provide its details in the following variables. Make sure you set `config.bot_name` in `config/application.rb` accordingly. For a detailed guide, see [Slack App Setup](https://github.com/jcraigk/karmachest/wiki/Slack-App-Setup).
+If you are working on Slack integration, create a Slack App specifically for development and provide its details in the following variables. Make sure you set `config.bot_name` in `config/application.rb` accordingly. For a detailed guide, see [Slack App Setup](https://github.com/jcraigk/kudochest/wiki/Slack-App-Setup).
 
 ```
 SLACK_APP_ID
@@ -88,7 +88,7 @@ SLACK_CLIENT_SECRET
 SLACK_SIGNING_SECRET
 ```
 
-If you are working on Discord integration, create a Discord App specifically for development and provide its details in the following variables.  Make sure you set `config.bot_name` in `config/application.rb` accordingly. You'll also want to fire up the Discord Gateway Listener from a fresh terminal using `bin/discord_listener`. For a detailed guide, see [Discord App Setup](https://github.com/jcraigk/karmachest/wiki/Discord-App-Setup).
+If you are working on Discord integration, create a Discord App specifically for development and provide its details in the following variables.  Make sure you set `config.bot_name` in `config/application.rb` accordingly. You'll also want to fire up the Discord Gateway Listener from a fresh terminal using `bin/discord_listener`. For a detailed guide, see [Discord App Setup](https://github.com/jcraigk/kudochest/wiki/Discord-App-Setup).
 
 ```
 DISCORD_APP_USERNAME
@@ -99,9 +99,10 @@ DISCORD_LISTENER_STARTUP_DELAY
 DISCORDRB_NONACL=true
 ```
 
-If you are working on OAuth integration, create the appropriate apps in the third party services and provide their values. You'll want to set `config.oauth_providers` in `config/application.rb` according to the integrations you have setup. Note that OAuth integrations are automatically disabled if `config.user_email_domains` is set.
+If you are working on OAuth integration, create the appropriate apps in the third party services and provide their values. You'll need to add each provider name to a comma-separated list and provide as `CONFIG_OAUTH_PROVIDERS=facebook,google`, for example. Note that OAuth integrations are automatically disabled if `CONFIG_USER_EMAIL_DOMAINS` is provided (also a comma-separated list).
 
 ```
+CONFIG_OAUTH_PROVIDERS
 OAUTH_FACEBOOK_KEY
 OAUTH_FACEBOOK_SECRET
 OAUTH_GOOGLE_KEY
@@ -117,16 +118,27 @@ RESPONSE_IMAGE_AWS_REGION
 RESPONSE_IMAGE_AWS_SECRET_ACCESS_KEY
 RESPONSE_IMAGE_HOST
 ```
+
+If you want to change any of the default app config, such as changing the "kudos" term, provide custom values for the following:
+```
+CONFIG_APP_NAME
+CONFIG_BOT_NAME
+CONFIG_BASE_URL
+CONFIG_FROM_EMAIL
+CONFIG_POINT_TERM
+CONFIG_POINTS_TERM
+CONFIG_SINGULAR_PREFIX
+```
 &nbsp;
 
 
 ## Security
 
-In `config/application.rb` you'll want to ensure that the Access Control section reflects the best configuration for your deploy.
+In `config/application.rb` you'll want to ensure that the Access Control section reflects the best configuration for your deploy, which you can provide by passing in environment variables.
 
-For single-team installs, leave `config.max_teams` at the default 1. After the first install occurs, no other users will be prompted to install when they login. Alternatively, if you want to administrate multiple KarmaChest installs from a single server, increase `config.max_teams`.
+For single-team installs, leave `CONFIG_MAX_TEAMS` at the default 1. After the first install occurs, no other users will be prompted to install when they login. Alternatively, if you want to administrate multiple KudoChest installs from a single server, increase `CONFIG_MAX_TEAMS`.
 
-If you are hosting the app on a public web server and your organization uses a dedicated email domain such as `my-company.com`, consider limiting logins to emails at that domain using the `config.user_email_domains` array. This will automatically disable all OAuth integrations if any domains are specified.
+If you are hosting the app on a public web server and your organization uses a dedicated email domain such as `my-company.com`, consider limiting logins to emails at that domain using the `CONFIG_USER_EMAIL_DOMAINS` array. This will automatically disable all OAuth integrations if any domains are specified.
 &nbsp;  
 &nbsp;  
 
@@ -153,7 +165,7 @@ For a detailed guide, see [[Administration]].
 
 Just like any other user, you may use the `connect` command to connect your profile so that your dashboard displays your progress.
 
-If you want to install the app in multiple workspaces under the same admin login, go to "App Settings" and click the team name in the upper left, then click "Install KarmaChest" or visit `https://<your-karmachest-domain>/teams/new`. Ensure that `config.max_teams` is greater than 1 in `config/application.rb`.
+If you want to install the app in multiple workspaces under the same admin login, go to "App Settings" and click the team name in the upper left, then click "Install KudoChest" or visit `https://<your-kudochest-domain>/teams/new`. Ensure that `config.max_teams` is greater than 1 in `config/application.rb`.
 &nbsp;  
 &nbsp;  
 
