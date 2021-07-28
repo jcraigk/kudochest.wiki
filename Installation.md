@@ -99,10 +99,10 @@ DISCORD_LISTENER_STARTUP_DELAY
 DISCORDRB_NONACL=true
 ```
 
-If you are working on OAuth integration, create the appropriate apps in the third party services and provide their values. You'll need to add each provider name to a comma-separated list and provide as `CONFIG_OAUTH_PROVIDERS=facebook,google`, for example. Note that OAuth integrations are automatically disabled if `CONFIG_USER_EMAIL_DOMAINS` is provided (also a comma-separated list).
+If you are working on OAuth integration, create the appropriate apps in the third party services and provide their values. You'll need to add each provider name to a comma-separated list and provide as `OAUTH_PROVIDERS=facebook,google`, for example. Note that OAuth integrations are automatically disabled if `USER_EMAIL_DOMAINS` is provided (also a comma-separated list).
 
 ```
-CONFIG_OAUTH_PROVIDERS
+OAUTH_PROVIDERS
 OAUTH_FACEBOOK_KEY
 OAUTH_FACEBOOK_SECRET
 OAUTH_GOOGLE_KEY
@@ -121,13 +121,13 @@ RESPONSE_IMAGE_HOST
 
 If you want to change any of the default app config, such as changing the "kudos" term, provide custom values for the following:
 ```
-CONFIG_APP_NAME
-CONFIG_BOT_NAME
-CONFIG_BASE_URL
-CONFIG_FROM_EMAIL
-CONFIG_POINT_TERM
-CONFIG_POINTS_TERM
-CONFIG_SINGULAR_PREFIX
+APP_NAME
+BOT_NAME
+BASE_URL
+FROM_EMAIL
+POINT_TERM
+POINTS_TERM
+SINGULAR_PREFIX
 ```
 &nbsp;
 
@@ -136,9 +136,9 @@ CONFIG_SINGULAR_PREFIX
 
 In `config/application.rb` you'll want to ensure that the Access Control section reflects the best configuration for your deploy, which you can provide by passing in environment variables.
 
-For single-team installs, leave `CONFIG_MAX_TEAMS` at the default 1. After the first install occurs, no other users will be prompted to install when they login. Alternatively, if you want to administrate multiple KudoChest installs from a single server, increase `CONFIG_MAX_TEAMS`.
+For single-team installs, leave `MAX_TEAMS` at the default 1. After the first install occurs, no other users will be prompted to install when they login. Alternatively, if you want to administrate multiple KudoChest installs from a single server, increase `MAX_TEAMS`.
 
-If you are hosting the app on a public web server and your organization uses a dedicated email domain such as `my-company.com`, consider limiting logins to emails at that domain using the `CONFIG_USER_EMAIL_DOMAINS` array. This will automatically disable all OAuth integrations if any domains are specified.
+If you are hosting the app on a public web server and your organization uses a dedicated email domain such as `my-company.com`, consider limiting logins to emails at that domain using the `USER_EMAIL_DOMAINS` array. This will automatically disable all OAuth integrations if any domains are specified.
 &nbsp;  
 &nbsp;  
 
