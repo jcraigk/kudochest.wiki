@@ -1,8 +1,9 @@
-![Logo](https://user-images.githubusercontent.com/104095/119203993-3c2ea180-ba49-11eb-811c-1f12d893b184.png)
+![app-144](https://user-images.githubusercontent.com/104095/127248911-467ea7c2-0b8c-4e46-bb90-a9af9aa4bad0.png)
+
 &nbsp;  
 &nbsp;  
 
-KarmaChest is an open source team engagement tool for Slack and Discord written in Ruby on Rails.
+KudoChest is an open source team engagement tool for Slack and Discord written in Ruby on Rails.
 &nbsp;  
 &nbsp;  
 
