@@ -121,6 +121,7 @@ RESPONSE_IMAGE_HOST
 
 If you want to change any of the default app config, such as changing the "kudos" term, provide custom values for the following:
 ```
+SHARED_ADMIN
 APP_NAME
 BOT_NAME
 BASE_URL
