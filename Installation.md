@@ -72,13 +72,6 @@ SMTP_PASSWORD
 SMTP_USERNAME
 ```
 
-For Sidekiq web admin UI at `/sidekiq`, setup desired username and password:
-
-```
-SIDEKIQ_USERNAME
-SIDEKIQ_PASSWORD
-```
-
 If you are working on Slack integration, create a Slack App specifically for development and provide its details in the following variables. Make sure you set `config.bot_name` in `config/application.rb` accordingly. For a detailed guide, see [Slack App Setup](https://github.com/jcraigk/kudochest/wiki/Slack-App-Setup).
 
 ```
@@ -168,7 +161,9 @@ Just like any other user, you may use the `connect` command to connect your prof
 
 If you want to install the app in multiple workspaces under the same admin login, go to "App Settings" and click the team name in the upper left, then click "Install KudoChest" or visit `https://<your-kudochest-domain>/teams/new`. Ensure that `config.max_teams` is greater than 1 in `config/application.rb`.
 &nbsp;  
-&nbsp;  
+&nbsp;
+
+To monitor Sidekiq asynchronous jobs, view the web UI at /sidekiq. You must be logged in as a user with the `admin` attribute set to true. This can be done through the Rails console.
 
 ## Onboarding
 
