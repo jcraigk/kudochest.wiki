@@ -112,7 +112,15 @@ RESPONSE_IMAGE_AWS_SECRET_ACCESS_KEY
 RESPONSE_IMAGE_HOST
 ```
 
-If you want to change any of the default app config, such as changing the "kudos" term, provide custom values for the following:
+For response image construction/caching, you'll need a disk volume that the Sidekiq process can write to. In the `docker-compose.yml` file, configure the `volume` property of the `sidekiq` container, replacing `/tmp` like so:
+
+```
+  sidekiq:
+    volumes:
+      - [/your/local/path]:/storage
+```
+
+If you want to change any of the default app config, provide custom values for the following:
 ```
 SHARED_ADMIN
 APP_NAME
