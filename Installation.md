@@ -112,9 +112,10 @@ RESPONSE_IMAGE_AWS_SECRET_ACCESS_KEY
 RESPONSE_IMAGE_HOST
 ```
 
-For response image construction/caching, you'll need a disk volume that the Sidekiq process can write to. In the `docker-compose.yml` file, configure the `volume` property of the `sidekiq` container, replacing `/tmp` like so:
+For response image construction/caching, you'll need a disk volume that the Sidekiq service can write to. In the `docker-compose.yml` file, configure the `volume` property of the `sidekiq` service, replacing the default `/tmp` like so:
 
 ```
+services:
   sidekiq:
     volumes:
       - [/your/local/path]:/storage
