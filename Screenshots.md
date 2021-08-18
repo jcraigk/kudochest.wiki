@@ -39,11 +39,11 @@
 
 <img width="527" alt="leaderboards" src="https://user-images.githubusercontent.com/104095/119164584-6ebca800-ba11-11eb-8af1-e23784514b2d.png">
 
-## "/karma" Modal Dialog (Slack only)
+## Modal Dialog (Slack only)
 
 ![screenshot2](https://user-images.githubusercontent.com/104095/119150402-43cb5780-ba03-11eb-8f1c-29ad198ce0a6.png)
 
-## Giving karma
+## Giving points
 
 <img width="696" alt="giving_karma1" src="https://user-images.githubusercontent.com/104095/119163762-9101f600-ba10-11eb-82d2-ddc497f95cce.png">
 <img width="703" alt="giving_karma2" src="https://user-images.githubusercontent.com/104095/119163773-92cbb980-ba10-11eb-8284-f21e51d1d035.png">
@@ -53,4 +53,4 @@
 
 ## Administration
 
-See [Administration](https://github.com/jcraigk/karmachest/wiki/Administration) for more screenshots.
+See [Administration](https://github.com/jcraigk/kudochest/wiki/Administration) for more screenshots.
