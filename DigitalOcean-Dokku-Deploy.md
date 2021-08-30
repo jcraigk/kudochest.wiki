@@ -123,22 +123,12 @@ dokku letsencrypt:auto-renew
 &nbsp;  
 
 
-11. Clone the repo (https://github.com/jcraigk/kudochest) to your local machine. You'll need to compile assets and commit them before pushing to Dokku. See the [README](https://github.com/jcraigk/kudochest) for details on development dependencies.
-
-```
-bundle exec rails assets:precompile 
-git add ./public/packs --force
-git commit -m 'Add assets'
-```
-&nbsp;  
-
-
-12. The `Procfile` in the root of the repo controls what processes get run by Dokku. If you do not need Discord integration, remove `listener: bin/discord_listener` and git add / git commit. You may also want to tweak details of the `CHECKS` and `DOKKU_SCALE` files. By default, one web process and one worker process will be run. See [Dokku Process Management](https://dokku.com/docs/processes/process-management/) for help.
+11. The `Procfile` in the root of the repo controls what processes get run by Dokku. If you do not need Discord integration, remove `listener: bin/discord_listener` and git add / git commit. You may also want to tweak details of the `CHECKS` and `DOKKU_SCALE` files. By default, one web process and one worker process will be run. See [Dokku Process Management](https://dokku.com/docs/processes/process-management/) for help.
 &nbsp;  
 &nbsp;  
 
 
-13. Push the build to the `master` git branch on your new Dokku server.
+12. Push the build to the `master` git branch on your new Dokku server.
 
 ```
 git remote add dokku dokku@<kudochest-host>:kudochest
