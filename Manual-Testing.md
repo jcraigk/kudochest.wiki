@@ -1,5 +1,3 @@
-# Manual Testing
-
 When testing KudoChest features, ensure that the bot response is in the correct channel/context and that its content is correct. Also, verify that the web profile for affected users are correct.
 
 
