@@ -47,8 +47,7 @@ When testing KudoChest features, ensure that the bot response is in the correct 
 * Use `@KudoChest help` to see help
 * Use `/kudos help` to see help
 * Send Direct Message to @KudoChest: "help"
-* Try `/kudos me`
-* Try `/kudos stats`
+* Try `/kudos me` or `/kudos stats`
 * Try `/kudos stats @user`
 * Try `/kudos top`
 * Try `/kudos top @user`
