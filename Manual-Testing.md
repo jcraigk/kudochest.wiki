@@ -1,7 +1,13 @@
 When testing KudoChest features, ensure that the bot response is in the correct channel/context and that its content is correct. Also, verify that the web profile for affected users are correct.
 
+The following checklist can be used during development or installation to check that the system is working as expected.
 
 ## User Stories
+
+### Slack installation
+
+* Login to website (initial login should be admin)
+* Install using the Add to Slack or Add to Discord button
 
 ### Admin
 
@@ -18,6 +24,7 @@ When testing KudoChest features, ensure that the bot response is in the correct 
 * In Slack enter `/kudos connect` and click on the link
 * Sign up using WM email or Slack login
 * After logged in, verify profile looks correct
+* Change your title in Slack, it should change on your profile as well
 * Test on desktop and mobile
 * Periodically verify that Dashboard reflects current state of profile
 
