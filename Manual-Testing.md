@@ -7,10 +7,11 @@ When testing KudoChest features, ensure that the bot response is in the correct 
 
 * Import kudos via CSV
 * Join New Public Channels (Click the button after testing)
-* Fast Ack vs not
-* Set Log Channel
-* Adjust Leveling values
-* Create loot shop items
+* Fast Ack
+* Log Channel
+* Leveling values
+* Loot Shop items
+* Topics
 
 ### Web Profiles
 
