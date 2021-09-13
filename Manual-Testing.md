@@ -1,0 +1,91 @@
+# Manual Testing
+
+When testing KudoChest features, ensure that the bot response is in the correct channel/context and that its content is correct. Also, verify that the web profile for affected users are correct.
+
+
+## User Stories
+
+### Admin
+
+Import kudos from Towelie
+Join New Public Channels (Click the button after testing)
+Fast Ack vs not
+Set Log Channel
+Adjust Leveling values
+Create loot shop items
+
+### Web Profiles
+
+In Slack enter `/kudos connect` and click on the link
+Sign up using WM email or Slack login
+After logged in, verify profile looks correct
+Test on desktop and mobile
+Periodically verify that Dashboard reflects current state of profile
+
+
+### Giving Kudos to a Single User
+
+Give a single user a kudo using "@user++" or "@user ++"
+Give a single user multiple kudos using "@user ++2"
+Give a single user multiple kudos using "@user +=2"
+Give a single user a kudo using inline emoji "@user :kudo:"
+Give a single user a kudo with any of the above methods and add a note
+Give a single user a kudo with any of the above methods and add a note with emoji in it
+
+
+### Giving Kudos to Multiple Users
+
+Give a kudo to multiple users in same message: EX "@alice++ @bob++"
+Give a kudo to a user group by name
+Give a kudo to a public channel by name "#public-channel"
+Give a kudo to local channel using "@channel"
+Give a kudo to a mixture of channel(s), group(s), and individuals(s) in same message
+Give a kudo in a Slack message thread
+We probably want to hold off on `@everyone++`
+
+
+### Issuing Commands
+
+Use `@KudoChest help` to see help
+Use `/kudos help` to see help
+Send Direct Message to @KudoChest: "help"
+Try `/kudos me`
+Try `/kudos stats`
+Try `/kudos stats @user`
+Try `/kudos top`
+Try `/kudos top @user`
+Try `/kudos mute`
+Try `/kudos unmute`
+
+
+### Private Channels
+
+Invite the bot to a Direct Message with 1 user
+Invite the bot to a DM with >1 user
+Try `@channel++`
+Try `@user++` to someone in the chat
+Try `@user++` to someone not in the chat
+
+
+### Dialog
+
+Enter `/kudos` to open the dialog
+Test usernames/channels, make sure autocomplete works
+Test combinations of keywords in a single submission (see Giving Kudos to Multiple Users above)
+
+
+### Graphical Responses
+
+Turn on Day or Night GIF responses, verify they are correct
+
+
+### Topics
+
+Try `@user :topic1:`
+Try `@user :topic2: :topic1:`
+Try reacting with `:topic1:`
+Try reacting with multiple topic emoji
+
+## Loot Shop
+Try `/kudos shop`
+Try `/kudos claim`
