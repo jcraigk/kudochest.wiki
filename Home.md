@@ -17,6 +17,7 @@
 * [[DigitalOcean Dokku Deploy]]
 * [[Slack App Setup]]
 * [[Discord App Setup]]
+* [[Manual Testing]]
 &nbsp;  
 &nbsp;  
 
