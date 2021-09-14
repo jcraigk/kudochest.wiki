@@ -113,3 +113,8 @@ The following checklist can be used during development or installation to check 
 
 * Try `/kudos shop`
 * Try `/kudos claim`
+
+## Wallboard
+
+* Does it display responses as they occur on the left side? Is the content correct?
+* Does it cycle through active profiles on the right side?
