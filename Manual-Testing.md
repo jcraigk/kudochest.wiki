@@ -9,6 +9,7 @@ The following checklist can be used during development or installation to check 
 * Login to website (initial login should be admin)
 * Install using the Add to Slack or Add to Discord button
 
+
 ### Admin
 
 * Import kudos via CSV
@@ -16,8 +17,11 @@ The following checklist can be used during development or installation to check 
 * Fast Ack (Slack only)
 * Log Channel
 * Leveling values
+* Browse kudos
+* Delete kudos
 * Loot Shop items
 * Topics
+
 
 ### Web Profiles
 
@@ -49,25 +53,25 @@ The following checklist can be used during development or installation to check 
 * Give a single user multiple kudos using "@user +=2"
 * Give a single user a kudo using inline emoji "@user :kudo:"
 * Give a single user a kudo with any of the above methods and add a note
-* Give a single user a kudo with any of the above methods and add a note with emoji in it
+* Give a single user a kudo with any of the above methods and add a note that includes an emoji
 
 
 ### Giving Kudos to Multiple Users
 
-* Give a kudo to multiple users in same message: EX "@alice++ @bob++"
-* Give a kudo to a user group by name
-* Give a kudo to a public channel by name "#public-channel"
-* Give a kudo to local channel using "@channel"
+* Give a kudo to multiple users in same message (`@alice++ @bob++`)
+* Give a kudo to a user group by name (`@usergroup++`)
+* Give a kudo to a public channel by name (`#public-channel`)
+* Give a kudo to local channel using `@channel` (Careful! This will ping everyone)
 * Give a kudo to a mixture of channel(s), group(s), and individuals(s) in same message
 * Give a kudo in a Slack message thread
-* Give a kudo to everyone with `@everyone++`
+* Give a kudo to everyone with `@everyone++` (Careful! This will ping everyone)
 
 
 ### Issuing Commands
 
 * Use `@KudoChest help` to see help
 * Use `/kudos help` to see help
-* Send Direct Message to @KudoChest: "help"
+* Send Direct Message to @KudoChest: `help`
 * Try `/kudos me` or `/kudos stats`
 * Try `/kudos stats @user`
 * Try `/kudos top`
@@ -85,10 +89,10 @@ The following checklist can be used during development or installation to check 
 * Try `@user++` to someone not in the chat
 
 
-### Dialog
+### Dialog (Slack only)
 
 * Enter `/kudos` to open the dialog
-* Test usernames/channels, make sure autocomplete works
+* Test usernames/groups/channels, make sure autocomplete works
 * Test combinations of keywords in a single submission (see Giving Kudos to Multiple Users above)
 
 
@@ -103,6 +107,7 @@ The following checklist can be used during development or installation to check 
 * Try `@user :topic2: :topic1:`
 * Try reacting with `:topic1:`
 * Try reacting with multiple topic emoji
+
 
 ## Loot Shop
 
