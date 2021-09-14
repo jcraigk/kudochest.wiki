@@ -4,7 +4,7 @@ The following checklist can be used during development or installation to check 
 
 ## User Stories
 
-### Slack installation
+### Chat workspace installation
 
 * Login to website (initial login should be admin)
 * Install using the Add to Slack or Add to Discord button
@@ -13,7 +13,7 @@ The following checklist can be used during development or installation to check 
 
 * Import kudos via CSV
 * Join New Public Channels (Click the button after testing)
-* Fast Ack
+* Fast Ack (Slack only)
 * Log Channel
 * Leveling values
 * Loot Shop items
@@ -21,13 +21,14 @@ The following checklist can be used during development or installation to check 
 
 ### Web Profiles
 
-* In Slack enter `/kudos connect` and click on the link
+* In chat, enter `@KudoChest connect` and click on the link
 * Sign up / login
 * Verify profile looks correct on dashboard
  ** Avatar Image
  ** Name (display name / real name)
  ** Title
- ** Kudos / Level
+ ** Total Kudos (given / received)
+ ** Level
  ** Giving Streak
 * Verify leaderboard looks correct on dashboard
  ** Team avatar
