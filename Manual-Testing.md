@@ -24,20 +24,20 @@ The following checklist can be used during development or installation to check 
 * In chat, enter `@KudoChest connect` and click on the link
 * Sign up / login
 * Verify profile looks correct on dashboard
- ** Avatar Image
- ** Name (display name / real name)
- ** Title
- ** Total Kudos (given / received)
- ** Level
- ** Giving Streak
+ * Avatar Image
+ * Name (display name / real name)
+ * Title
+ * Total Kudos (given / received)
+ * Level
+ * Giving Streak
 * Verify leaderboard looks correct on dashboard
- ** Team avatar
- ** Total kudos
- ** Leaderboard contents are contextual based on user
- ** Leaderboard paging
+ * Team avatar
+ * Total kudos
+ * Leaderboard contents are contextual based on user
+ * Leaderboard paging
 * Verify kudos history looks correct on dashboard
- ** Graph
- ** Table
+ * Graph
+ * Table
 * Change your title in Slack, it should change on the profile as well
 * Test layout on desktop and mobile
 
