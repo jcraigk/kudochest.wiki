@@ -31,13 +31,13 @@ The following checklist can be used during development or installation to check 
   * Level
   * Giving Streak
 * Verify leaderboard looks correct on dashboard
- * Team avatar
- * Total kudos
- * Leaderboard contents are contextual based on user
- * Leaderboard paging
+  * Team avatar
+  * Total kudos
+  * Leaderboard contents are contextual based on user
+  * Leaderboard paging
 * Verify kudos history looks correct on dashboard
- * Graph
- * Table
+  * Graph
+  * Table
 * Change your title in Slack, it should change on the profile as well
 * Test layout on desktop and mobile
 
