@@ -22,11 +22,23 @@ The following checklist can be used during development or installation to check 
 ### Web Profiles
 
 * In Slack enter `/kudos connect` and click on the link
-* Sign up using WM email or Slack login
-* After logged in, verify profile looks correct
-* Change your title in Slack, it should change on your profile as well
-* Test on desktop and mobile
-* Periodically verify that Dashboard reflects current state of profile
+* Sign up / login
+* Verify profile looks correct on dashboard
+ ** Avatar Image
+ ** Name (display name / real name)
+ ** Title
+ ** Kudos / Level
+ ** Giving Streak
+* Verify leaderboard looks correct on dashboard
+ ** Team avatar
+ ** Total kudos
+ ** Leaderboard contents are contextual based on user
+ ** Leaderboard paging
+* Verify kudos history looks correct on dashboard
+ ** Graph
+ ** Table
+* Change your title in Slack, it should change on the profile as well
+* Test layout on desktop and mobile
 
 
 ### Giving Kudos to a Single User
