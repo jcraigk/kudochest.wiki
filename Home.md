@@ -25,3 +25,5 @@
 
 * [[Administration]]
 * [[Onboarding]]
+
+![pixil-frame-0_-_2020-02-22T213030 735](https://user-images.githubusercontent.com/104095/133520609-e2c6216a-76e3-4056-86c5-3145dc19f6bf.png)
