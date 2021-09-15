@@ -23,6 +23,12 @@ The following checklist can be used during development or installation to check 
 * Topics
 
 
+### Accounts
+* Sign up using each method you have enabled (OAuth, email)
+* Ensure email confirmation works
+* Ensure password reset works
+
+
 ### Web Profiles
 
 * In chat, enter `@KudoChest connect` and click on the link
@@ -118,3 +124,9 @@ The following checklist can be used during development or installation to check 
 
 * Does it display responses as they occur on the left side? Is the content correct?
 * Does it cycle through active profiles on the right side?
+
+
+## Periodic Jobs
+
+* Ensure token throttling job runs at expected times
+* Ensure weekly digest emails are correct
