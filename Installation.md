@@ -50,7 +50,7 @@ First, you must generate a secret with `rails secret` and assign it to `RAILS_SE
 
 You must set `RAILS_ENV` to `production` in production environments.
 
-You may provide `DATABASE_URL` or `config/database.yml`.
+You may provide `DATABASE_URL` or [`DB_USER`, `DB_PASS`, `DB_HOST`, and `DB_NAME`] via environment variables. You may also directly edit `config/database.yml`.
 
 You may provide `REDIS_URL` or leave it blank for default `localhost:6379`.
 
