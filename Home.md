@@ -1,4 +1,4 @@
-![app-144](https://user-images.githubusercontent.com/104095/127248911-467ea7c2-0b8c-4e46-bb90-a9af9aa4bad0.png)
+![pixil-frame-0_-_2020-01-31T145315 627](https://user-images.githubusercontent.com/104095/133496201-9c0be78a-7481-4d6d-80e8-6946b534e57e.png)
 
 **KudoChest** is an open source team engagement tool for Slack and Discord written in Ruby on Rails.
 &nbsp;  
