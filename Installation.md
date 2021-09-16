@@ -132,8 +132,14 @@ POINT_TERM
 POINTS_TERM
 SINGULAR_PREFIX
 ```
-&nbsp;
 
+For error tracking, Honeybadger and Sentry are provided by default. You can activate one or both by providing your credentials:
+```
+HONEYBADGER_API_KEY
+SENTRY_DSN
+```
+
+&nbsp;
 
 ## Security
 
