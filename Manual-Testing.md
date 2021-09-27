@@ -14,7 +14,7 @@ The following checklist can be used during development or installation to check 
 
 * Import kudos via CSV
 * Join New Public Channels (Click the button after testing)
-* Fast Ack (Slack only)
+* Fast Ack enabled vs disabled (Slack only)
 * Log Channel
 * Leveling values
 * Browse kudos
@@ -24,7 +24,7 @@ The following checklist can be used during development or installation to check 
 
 
 ### Accounts
-* Sign up using each method you have enabled (OAuth, email)
+* Sign up using each enabled method (OAuth providers, email)
 * Ensure email confirmation works
 * Ensure password reset works
 
@@ -48,8 +48,14 @@ The following checklist can be used during development or installation to check 
 * Verify kudos history looks correct on dashboard
   * Graph
   * Table
-* Change your title in Slack, it should change on the profile as well
+* Change your title in Slack, it should change on the web profile as well
 * Test layout on desktop and mobile
+
+
+## Preferences
+* Ensure `/kudos preferences` dialog works (Slack only)
+* Ensure `/profile-settings` works on the website
+* Verify announcement settings work as expected (giving, receiving)
 
 
 ### Giving Kudos to a Single User
@@ -129,4 +135,4 @@ The following checklist can be used during development or installation to check 
 ## Periodic Jobs
 
 * Ensure token throttling job runs at expected times
-* Ensure weekly digest emails are correct
+* Ensure weekly report emails are correct
