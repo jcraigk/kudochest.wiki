@@ -67,13 +67,12 @@ The following is the result of using the `/kudos help` command in Slack:
  * `help`  You're looking at it!
  * `levels`  See a chart mapping kudos to levels
  * `me`  See your current stats
- * `mute`  Disable unsolicited direct messages
+ * `preferences`  Update your preferences
  * `settings`  See app configuration (set by admin)
  * `stats [@user]`  See another user's stats (minus private stuff)
  * `top`  See the leaderboard of kudos earners
  * `topics`  See all topics
  * `undo`  Revoke kudos you just gave
- * `unmute`  Enable unsolicited direct messages
  * `shop`  See a list of claimable rewards
  * `claim [item]`  Claim a shop item by name
 See help on the web for more info
