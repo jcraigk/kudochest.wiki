@@ -75,5 +75,4 @@ The following is the result of using the `/kudos help` command in Slack:
  * `undo`  Revoke kudos you just gave
  * `shop`  See a list of claimable rewards
  * `claim [item]`  Claim a shop item by name
-See help on the web for more info
 
