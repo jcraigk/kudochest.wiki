@@ -9,10 +9,6 @@ display_information:
   description: Team engagement through micro gratitude
   background_color: "#3491c7"
 features:
-  app_home:
-    home_tab_enabled: false
-    messages_tab_enabled: true
-    messages_tab_read_only_enabled: false
   bot_user:
     display_name: KudoChest
     always_online: true
