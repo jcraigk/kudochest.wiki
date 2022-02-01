@@ -66,6 +66,7 @@ settings:
       - message.channels
       - message.groups
       - message.im
+      - message.mpim
       - reaction_added
       - reaction_removed
       - subteam_created
