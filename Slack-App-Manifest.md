@@ -1,9 +1,6 @@
 The following App Manifest may be used to speed up Slack App configuration.
 
 ```
-_metadata:
-  major_version: 1
-  minor_version: 1
 display_information:
   name: KudoChest
   description: Team engagement through micro gratitude
