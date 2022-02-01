@@ -9,7 +9,8 @@ See [[Screenshots]] for visual references.
 
 ## Common Features (Slack and Discord)
 
-* Give points by chatting "++"
+* Give points (kudos) by chatting "++"
+* Send "kudonts" by chatting "--" (can be deducted from user total points or disabled completely)
 * Give points with emoji reactions
 * Give points with inline emoji
 * Add personalized notes
@@ -42,37 +43,3 @@ See [[Screenshots]] for visual references.
 * Send responses in conversation threads
 * Fast Acknowledgement (bot responds immediately and updates when result is available)
 * Auto-join new channels
-&nbsp;  
-&nbsp;  
-
-
-## Help Command
-
-The following is the result of using the `/kudos help` command in Slack:
-
-**Giving kudos:**
- * `/kudos` by itself for assistance (tip: use Tab key)
- * Type `@user++`, `@group++`, `#channel++`, or `#everyone++` where bot can hear
- * Type `@user`:high_brightness:, `@group`:high_brightness:, `#channel`:high_brightness:, or `#everyone`:high_brightness: where bot can hear
- * React with :high_brightness: where bot can hear
- * *User ++* Action ("..." menu on a user message)
-
-**Issuing commands:**
- * `/kudos [keyword]`
- * `@KudoChest [keyword]` where bot can hear
- * Direct message to @KudoChest
-
-**Command keywords:**
- * `connect`  Connect your chat profile to your web account
- * `help`  You're looking at it!
- * `levels`  See a chart mapping kudos to levels
- * `me`  See your current stats
- * `preferences`  Update your preferences
- * `settings`  See app configuration (set by admin)
- * `stats [@user]`  See another user's stats (minus private stuff)
- * `top`  See the leaderboard of kudos earners
- * `topics`  See all topics
- * `undo`  Revoke kudos you just gave
- * `shop`  See a list of claimable rewards
- * `claim [item]`  Claim a shop item by name
-
