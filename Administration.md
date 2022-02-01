@@ -20,7 +20,7 @@ Within each tab, you can hover over the question mark icons to receive more deta
 
 ## Giving Kudos
 
-<img width="1373" alt="giving_karma" src="https://user-images.githubusercontent.com/104095/119176123-8dc23680-ba1f-11eb-9bb8-f857658eee93.png">
+<img width="1389" alt="giving_points" src="https://user-images.githubusercontent.com/104095/151925009-453682c5-8a9c-4957-9398-7dd55147cc2f.png">
 
 ## Emoji
 
