@@ -24,7 +24,7 @@ Within each tab, you can hover over the question mark icons to receive more deta
 
 ## Emoji
 
-<img width="1373" alt="emoji" src="https://user-images.githubusercontent.com/104095/119176126-8e5acd00-ba1f-11eb-956b-a20b86044905.png">
+<img width="1371" alt="emoji" src="https://user-images.githubusercontent.com/104095/151925085-c0ab0e1e-ef0c-4fca-a85e-63e43525848b.png">
 
 ## Throttling
 
