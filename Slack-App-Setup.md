@@ -68,6 +68,7 @@ Subscribe to the following Bot Events:
 * message.channels
 * message.groups
 * message.im
+* message.mpim
 * reaction_added
 * reaction_removed
 * subteam_created
