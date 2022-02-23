@@ -54,6 +54,8 @@ You may provide `DATABASE_URL` or [`DB_USER`, `DB_PASS`, `DB_HOST`, and `DB_NAME
 
 You may provide `REDIS_URL` or leave it blank for default `localhost:6379`.
 
+For privacy reasons, the default log level in production is `error`. You may change this by passing in a different value as `LOG_LEVEL`.
+
 Provide the following to enable the web UI where app administration takes place. For local development, these will likely be `ASSET_HOST=http://localhost:3000` and `WEB_DOMAIN=localhost:3000`. Better yet, use an [ngrok](https://ngrok.com/) tunnel.
 
 For production deploys, a sensible solution would be to use a subdomain on your organization's primary domain, such as `kudochest.my-company.com` or `kudos.my-company.com`.
