@@ -126,7 +126,7 @@ services:
 If you want to change any of the default app config, provide custom values for the following:
 ```
 SHARED_ADMIN
-APP_DISPLAY_NAME or APP_NAME
+APP_NAME
 BOT_NAME
 BASE_URL
 FROM_EMAIL
