@@ -14,7 +14,7 @@ There are many ways to host the KudoChest web components. The following is one p
 &nbsp;  
 
 
-3. Enter the IP address of the Droplet in your browser. The Dokku init screen should appear. In the "Hostname" field, enter the value of `<kudochest-host>`. Leave "Use virtualhost naming for apps" **disabled**. Click "Finish Setup".
+3. Enter the IP address of the Droplet in your browser. The Dokku init screen should appear. Enter a public key you'll use for deploying to the server. In the "Hostname" field, enter the value of `<kudochest-host>`. Leave "Use virtualhost naming for apps" **disabled**. Click "Finish Setup".
 
 <img width="649" alt="dokku_hostname" src="https://user-images.githubusercontent.com/104095/119223286-539f7600-baad-11eb-96ba-d2792f1f3312.png">
 &nbsp;  
