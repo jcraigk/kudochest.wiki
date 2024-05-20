@@ -40,7 +40,7 @@ chmod 600 ~/.ssh/authorized_keys
 exit
 sudo vim /etc/ssh/sshd_config
 # => Change PermitRootLogin to "no"
-sudo systemctl reload sshd
+sudo systemctl reload ssh
 exit
 ssh <admin-user>@<kudochest-host>
 ```
